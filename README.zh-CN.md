@@ -2,13 +2,13 @@
 
 # 陈立帆 · AI Native Builder
 
-我做可以亲手体验的 AI 产品，也研究 Agent 在真实工作流里如何执行、失败和恢复。
+我做两类 AI 产品：一类让人用手势和对话参与故事，另一类让团队看清数字员工在做什么、何时需要人接手。
 
 Shanghai · ShanghaiTech University · WhiteSailLabs
 
 ## 精选作品
 
-<table><tr><td width="33%" valign="top"><a href="https://github.com/WhiteSailLabs/tarot-showcase"><img src="https://raw.githubusercontent.com/WhiteSailLabs/tarot-showcase/main/cover.jpg" alt="今日关系牌" width="100%"/><br/><strong>今日关系牌</strong></a><br/><sub>手势交互 · 浏览器原型</sub></td><td width="33%" valign="top"><a href="https://github.com/WhiteSailLabs/english-drama-showcase"><img src="https://raw.githubusercontent.com/WhiteSailLabs/english-drama-showcase/main/cover.jpg" alt="AI 短剧学外语" width="100%"/><br/><strong>AI 短剧学外语</strong></a><br/><sub>互动剧情 · MVP 开发中</sub></td><td width="33%" valign="top"><a href="https://github.com/WhiteSailLabs/orgos-showcase"><img src="https://raw.githubusercontent.com/WhiteSailLabs/orgos-showcase/main/cover.jpg" alt="OrgOS 数字员工" width="100%"/><br/><strong>OrgOS 数字员工</strong></a><br/><sub>数字员工 · 审批与状态</sub></td></tr></table>
+<table><tr><td width="33%" valign="top"><a href="https://github.com/WhiteSailLabs/tarot-showcase"><img src="https://raw.githubusercontent.com/WhiteSailLabs/tarot-showcase/main/cover.jpg" alt="牌间 · 手势塔罗" width="100%"/><br/><strong>牌间 · 手势塔罗</strong></a><br/><sub>抬手抽三张牌，从自己、对方和关系走向三个角度，看同一个问题。</sub></td><td width="33%" valign="top"><a href="https://github.com/WhiteSailLabs/english-drama-showcase"><img src="https://raw.githubusercontent.com/WhiteSailLabs/english-drama-showcase/main/cover.jpg" alt="下一句 · 互动英语短剧" width="100%"/><br/><strong>下一句 · 互动英语短剧</strong></a><br/><sub>在故事里练英语。你选的下一句台词，决定这一幕怎么演。</sub></td><td width="33%" valign="top"><a href="https://github.com/WhiteSailLabs/orgos-showcase"><img src="https://raw.githubusercontent.com/WhiteSailLabs/orgos-showcase/main/cover.jpg" alt="OrgOS · 数字员工工作台" width="100%"/><br/><strong>OrgOS · 数字员工工作台</strong></a><br/><sub>把任务交给数字员工，随时看清谁在做、按哪版计划做、哪一步等你批准。</sub></td></tr></table>
 
 ## 我的工作方式
 
