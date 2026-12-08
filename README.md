@@ -1,21 +1,14 @@
-<p align="center">
-  <img src="assets/editorial-fde-banner-3x1.png" alt="From ambiguity to a precise deployed outcome" width="100%" />
-</p>
+English · <a href="README.zh-CN.md">简体中文</a>
 
-<p align="center">
-  <strong>English</strong> · <a href="README.zh-CN.md">简体中文</a>
-</p>
+# Lifan Chen · AI Native Builder
 
-<h1 align="center">LiFan Chen · Agent Engineer / FDE</h1>
+I build interactive AI products and study how agents execute, fail, and recover in real workflows.
 
-<p align="center">
-  <strong>I turn ambiguous workflows into measurable, deployable agent systems.</strong><br/>
-  From field discovery and rapid prototyping to evaluation, integration, and capability transfer.
-</p>
+Shanghai · ShanghaiTech University · WhiteSailLabs
 
-<p align="center">
-  Shanghai, China · ShanghaiTech University
-</p>
+## Featured projects
+
+<table><tr><td width="33%" valign="top"><a href="https://github.com/WhiteSailLabs/tarot-showcase"><img src="https://raw.githubusercontent.com/WhiteSailLabs/tarot-showcase/main/cover.jpg" alt="Gesture Tarot" width="100%"/><br/><strong>Gesture Tarot</strong></a><br/><sub>Gesture-driven browser prototype</sub></td><td width="33%" valign="top"><a href="https://github.com/WhiteSailLabs/english-drama-showcase"><img src="https://raw.githubusercontent.com/WhiteSailLabs/english-drama-showcase/main/cover.jpg" alt="Interactive English Drama" width="100%"/><br/><strong>Interactive English Drama</strong></a><br/><sub>Branching dialogue · MVP in development</sub></td><td width="33%" valign="top"><a href="https://github.com/WhiteSailLabs/orgos-showcase"><img src="https://raw.githubusercontent.com/WhiteSailLabs/orgos-showcase/main/cover.jpg" alt="OrgOS" width="100%"/><br/><strong>OrgOS</strong></a><br/><sub>Digital workforce · approval and state</sub></td></tr></table>
 
 ## How I work
 

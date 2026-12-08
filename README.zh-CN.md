@@ -1,21 +1,14 @@
-<p align="center">
-  <img src="assets/editorial-fde-banner-3x1.png" alt="从模糊问题走向精准、可部署的结果" width="100%" />
-</p>
+<a href="README.md">English</a> · 简体中文
 
-<p align="center">
-  <a href="README.md">English</a> · <strong>简体中文</strong>
-</p>
+# 陈立帆 · AI Native Builder
 
-<h1 align="center">LiFan Chen · Agent 工程师 / FDE</h1>
+我做可以亲手体验的 AI 产品，也研究 Agent 在真实工作流里如何执行、失败和恢复。
 
-<p align="center">
-  <strong>我把模糊的业务流程转化为可度量、可部署的 Agent 系统。</strong><br/>
-  从现场发现、快速原型，到评估、集成与能力转移。
-</p>
+Shanghai · ShanghaiTech University · WhiteSailLabs
 
-<p align="center">
-  中国上海 · 上海科技大学
-</p>
+## 精选作品
+
+<table><tr><td width="33%" valign="top"><a href="https://github.com/WhiteSailLabs/tarot-showcase"><img src="https://raw.githubusercontent.com/WhiteSailLabs/tarot-showcase/main/cover.jpg" alt="今日关系牌" width="100%"/><br/><strong>今日关系牌</strong></a><br/><sub>手势交互 · 浏览器原型</sub></td><td width="33%" valign="top"><a href="https://github.com/WhiteSailLabs/english-drama-showcase"><img src="https://raw.githubusercontent.com/WhiteSailLabs/english-drama-showcase/main/cover.jpg" alt="AI 短剧学外语" width="100%"/><br/><strong>AI 短剧学外语</strong></a><br/><sub>互动剧情 · MVP 开发中</sub></td><td width="33%" valign="top"><a href="https://github.com/WhiteSailLabs/orgos-showcase"><img src="https://raw.githubusercontent.com/WhiteSailLabs/orgos-showcase/main/cover.jpg" alt="OrgOS 数字员工" width="100%"/><br/><strong>OrgOS 数字员工</strong></a><br/><sub>数字员工 · 审批与状态</sub></td></tr></table>
 
 ## 我的工作方式
 
