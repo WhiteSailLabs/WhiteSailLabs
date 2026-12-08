@@ -2,13 +2,13 @@ English · <a href="README.zh-CN.md">简体中文</a>
 
 # Lifan Chen · AI Native Builder
 
-I build interactive AI products and study how agents execute, fail, and recover in real workflows.
+I build AI products you can play with and agent workflows you can inspect. My work ranges from drawing tarot cards with a gesture to deciding when a digital worker needs human approval.
 
 Shanghai · ShanghaiTech University · WhiteSailLabs
 
 ## Featured projects
 
-<table><tr><td width="33%" valign="top"><a href="https://github.com/WhiteSailLabs/tarot-showcase"><img src="https://raw.githubusercontent.com/WhiteSailLabs/tarot-showcase/main/cover.jpg" alt="Gesture Tarot" width="100%"/><br/><strong>Gesture Tarot</strong></a><br/><sub>Gesture-driven browser prototype</sub></td><td width="33%" valign="top"><a href="https://github.com/WhiteSailLabs/english-drama-showcase"><img src="https://raw.githubusercontent.com/WhiteSailLabs/english-drama-showcase/main/cover.jpg" alt="Interactive English Drama" width="100%"/><br/><strong>Interactive English Drama</strong></a><br/><sub>Branching dialogue · MVP in development</sub></td><td width="33%" valign="top"><a href="https://github.com/WhiteSailLabs/orgos-showcase"><img src="https://raw.githubusercontent.com/WhiteSailLabs/orgos-showcase/main/cover.jpg" alt="OrgOS" width="100%"/><br/><strong>OrgOS</strong></a><br/><sub>Digital workforce · approval and state</sub></td></tr></table>
+<table><tr><td width="33%" valign="top"><a href="https://github.com/WhiteSailLabs/tarot-showcase"><img src="https://raw.githubusercontent.com/WhiteSailLabs/tarot-showcase/main/cover.jpg" alt="Between Cards" width="100%"/><br/><strong>Between Cards</strong></a><br/><sub>Gesture tarot for two perspectives and a shared question.</sub></td><td width="33%" valign="top"><a href="https://github.com/WhiteSailLabs/english-drama-showcase"><img src="https://raw.githubusercontent.com/WhiteSailLabs/english-drama-showcase/main/cover.jpg" alt="Your Next Line" width="100%"/><br/><strong>Your Next Line</strong></a><br/><sub>Learn English in short dramas where your next line changes the scene.</sub></td><td width="33%" valign="top"><a href="https://github.com/WhiteSailLabs/orgos-showcase"><img src="https://raw.githubusercontent.com/WhiteSailLabs/orgos-showcase/main/cover.jpg" alt="OrgOS" width="100%"/><br/><strong>OrgOS</strong></a><br/><sub>Follow the task, the plan revision, and the decision that needs a human.</sub></td></tr></table>
 
 ## How I work
 
