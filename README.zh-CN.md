@@ -12,9 +12,15 @@ Shanghai · ShanghaiTech University · WhiteSailLabs
 
 ## 开源贡献
 
-**[Fresher](https://github.com/AlexSergey/fresher) · Rust · macOS** — [已合并的 PR #24](https://github.com/AlexSergey/fresher/pull/24)
+<!-- contributions:start -->
 
-修复了挂载快照后磁盘报告重复统计同一 APFS 卷的问题，并补充回归测试，确保不同卷仍能分别计入。
+| 项目 | 技术栈 | 解决的问题 | 已合并 PR |
+| --- | --- | --- | --- |
+| [**Taskdesk**](https://github.com/taskdeskdev/taskdesk)<br>★ 147 | TypeScript · Node.js | 同一服务进程并发导入同一会话时只创建一个任务，失败后仍可重试。 | [#2942](https://github.com/taskdeskdev/taskdesk/pull/2942) |
+| [**Cherry Studio**](https://github.com/CherryHQ/cherry-studio)<br>★ 54,434 | TypeScript · Vitest | 修正移除 URL 末尾 `#` 后的返回类型，并补充类型测试。 | [#27638](https://github.com/CherryHQ/cherry-studio/pull/27638) |
+| [**Fresher**](https://github.com/AlexSergey/fresher)<br>★ 513 | Rust · macOS | 修复 APFS 卷和快照同时挂载时磁盘用量被重复计算的问题。 | [#24](https://github.com/AlexSergey/fresher/pull/24) |
+
+<!-- contributions:end -->
 
 ## 我的工作方式
 

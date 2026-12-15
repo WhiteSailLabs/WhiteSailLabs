@@ -12,9 +12,15 @@ Shanghai · ShanghaiTech University · WhiteSailLabs
 
 ## Open Source Contributions
 
-**[Fresher](https://github.com/AlexSergey/fresher) · Rust · macOS** — [Merged PR #24](https://github.com/AlexSergey/fresher/pull/24)
+<!-- contributions:start -->
 
-Fixed a disk usage report that counted the same APFS volume twice when a snapshot was mounted. Added regression tests to keep distinct volumes separate.
+| Project | Stack | What changed | Merged PR |
+| --- | --- | --- | --- |
+| [**Taskdesk**](https://github.com/taskdeskdev/taskdesk)<br>★ 147 | TypeScript · Node.js | Prevented duplicate tasks when one server process imports a session concurrently. Failed imports remain retryable. | [#2942](https://github.com/taskdeskdev/taskdesk/pull/2942) |
+| [**Cherry Studio**](https://github.com/CherryHQ/cherry-studio)<br>★ 54,434 | TypeScript · Vitest | Fixed an incorrect TypeScript return type for URLs stripped of a trailing `#` and added a type test. | [#27638](https://github.com/CherryHQ/cherry-studio/pull/27638) |
+| [**Fresher**](https://github.com/AlexSergey/fresher)<br>★ 513 | Rust · macOS | Stopped disk reports from counting an APFS volume twice when its snapshot was also mounted. | [#24](https://github.com/AlexSergey/fresher/pull/24) |
+
+<!-- contributions:end -->
 
 ## How I work
 

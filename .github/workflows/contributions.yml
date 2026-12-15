@@ -1,0 +1,36 @@
+name: Update open source contributions
+
+on:
+  schedule:
+    - cron: '17 1,7,13,19 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-contributions
+
+jobs:
+  sync:
+    if: github.repository == 'WhiteSailLabs/WhiteSailLabs' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - name: Read merged public PRs and render both profiles
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 .github/contributions.py
+      - name: Publish changed profiles
+        run: |
+          git add -- README.md README.zh-CN.md
+          if git diff --cached --quiet; then
+            echo "Profiles are up to date."
+            exit 0
+          fi
+          git diff --cached --check
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m "Refresh merged open source contributions"
+          git push origin HEAD:main

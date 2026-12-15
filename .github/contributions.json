@@ -1,0 +1,56 @@
+{
+  "CherryHQ/cherry-studio#27638": {
+    "project": "Cherry Studio",
+    "stack": "TypeScript · Vitest",
+    "en": "Fixed an incorrect TypeScript return type for URLs stripped of a trailing `#` and added a type test.",
+    "zh": "修正移除 URL 末尾 `#` 后的返回类型，并补充类型测试。"
+  },
+  "taskdeskdev/taskdesk#2942": {
+    "project": "Taskdesk",
+    "stack": "TypeScript · Node.js",
+    "en": "Prevented duplicate tasks when one server process imports a session concurrently. Failed imports remain retryable.",
+    "zh": "同一服务进程并发导入同一会话时只创建一个任务，失败后仍可重试。"
+  },
+  "AlexSergey/fresher#24": {
+    "project": "Fresher",
+    "stack": "Rust · macOS",
+    "en": "Stopped disk reports from counting an APFS volume twice when its snapshot was also mounted.",
+    "zh": "修复 APFS 卷和快照同时挂载时磁盘用量被重复计算的问题。"
+  },
+  "AlexSergey/fresher#25": {
+    "project": "Fresher",
+    "stack": "Rust · macOS",
+    "en": "Added checks to identify uv’s default macOS package cache and skip look-alike directories.",
+    "zh": "识别 macOS 上 uv 的默认软件包缓存，并跳过结构相似的无关目录。"
+  },
+  "nowledge-co/hawdb#2409": {
+    "project": "HawDB",
+    "stack": "Rust · Cypher",
+    "en": "Made `EXPLAIN` report the vector index’s actual distance metric instead of always showing cosine.",
+    "zh": "让 `EXPLAIN` 显示向量索引实际使用的距离度量，修正一律显示为余弦的问题。"
+  },
+  "NVlabs/nanolize#60": {
+    "project": "Nanolize",
+    "stack": "Python · AST",
+    "en": "Taught import checks to recognize names bound by module-level `match` statements.",
+    "zh": "让导入检查识别模块顶层 `match` 语句绑定的名称，减少缺失导入的误报。"
+  },
+  "hi-harness/hi-harness#365": {
+    "project": "hi-harness",
+    "stack": "TypeScript",
+    "en": "Kept both dates in Chinese date-range queries so memory search covers the full interval.",
+    "zh": "保留中文日期区间的起止日期，让记忆检索覆盖完整时间段。"
+  },
+  "mikutyan4/P-Accept#124": {
+    "project": "P-Accept",
+    "stack": "Python · JSONL",
+    "en": "Kept new evaluation results readable when resuming a checkpoint after an interrupted write.",
+    "zh": "修复评测记录写入中断后，续跑产生的新结果在重启时无法读取的问题。"
+  },
+  "walidboulanouar/freefall#32": {
+    "project": "Freefall",
+    "stack": "Python · SSE",
+    "en": "Reassembled model replies when a streaming event splits one JSON object across multiple data lines.",
+    "zh": "修复流式事件将一条 JSON 消息分成多行时，模型回复丢失的问题。"
+  }
+}
