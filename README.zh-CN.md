@@ -10,6 +10,12 @@ Shanghai · ShanghaiTech University · WhiteSailLabs
 
 <table><tr><td width="33%" valign="top"><a href="https://github.com/WhiteSailLabs/tarot-showcase"><img src="https://raw.githubusercontent.com/WhiteSailLabs/tarot-showcase/main/cover.jpg" alt="牌间 · 手势塔罗" width="100%"/><br/><strong>牌间 · 手势塔罗</strong></a><br/><sub>抬手抽三张牌，从自己、对方和关系走向三个角度，看同一个问题。</sub></td><td width="33%" valign="top"><a href="https://github.com/WhiteSailLabs/english-drama-showcase"><img src="https://raw.githubusercontent.com/WhiteSailLabs/english-drama-showcase/main/cover.jpg" alt="下一句 · 互动英语短剧" width="100%"/><br/><strong>下一句 · 互动英语短剧</strong></a><br/><sub>在故事里练英语。你选的下一句台词，决定这一幕怎么演。</sub></td><td width="33%" valign="top"><a href="https://github.com/WhiteSailLabs/orgos-showcase"><img src="https://raw.githubusercontent.com/WhiteSailLabs/orgos-showcase/main/cover.jpg" alt="OrgOS · 数字员工工作台" width="100%"/><br/><strong>OrgOS · 数字员工工作台</strong></a><br/><sub>把任务交给数字员工，随时看清谁在做、按哪版计划做、哪一步等你批准。</sub></td></tr></table>
 
+## 开源贡献
+
+**[Fresher](https://github.com/AlexSergey/fresher) · Rust · macOS** — [已合并的 PR #24](https://github.com/AlexSergey/fresher/pull/24)
+
+修复了挂载快照后磁盘报告重复统计同一 APFS 卷的问题，并补充回归测试，确保不同卷仍能分别计入。
+
 ## 我的工作方式
 
 `看清实际工作` → `选一个值得解决的问题` → `做出可用版本` → `测试容易出错的地方` → `放回日常流程`

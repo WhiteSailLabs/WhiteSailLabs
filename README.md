@@ -10,6 +10,12 @@ Shanghai · ShanghaiTech University · WhiteSailLabs
 
 <table><tr><td width="33%" valign="top"><a href="https://github.com/WhiteSailLabs/tarot-showcase"><img src="https://raw.githubusercontent.com/WhiteSailLabs/tarot-showcase/main/cover.jpg" alt="Between Cards" width="100%"/><br/><strong>Between Cards</strong></a><br/><sub>Gesture tarot for two perspectives and a shared question.</sub></td><td width="33%" valign="top"><a href="https://github.com/WhiteSailLabs/english-drama-showcase"><img src="https://raw.githubusercontent.com/WhiteSailLabs/english-drama-showcase/main/cover.jpg" alt="Your Next Line" width="100%"/><br/><strong>Your Next Line</strong></a><br/><sub>Learn English in short dramas where your next line changes the scene.</sub></td><td width="33%" valign="top"><a href="https://github.com/WhiteSailLabs/orgos-showcase"><img src="https://raw.githubusercontent.com/WhiteSailLabs/orgos-showcase/main/cover.jpg" alt="OrgOS" width="100%"/><br/><strong>OrgOS</strong></a><br/><sub>Follow the task, the plan revision, and the decision that needs a human.</sub></td></tr></table>
 
+## Open Source Contributions
+
+**[Fresher](https://github.com/AlexSergey/fresher) · Rust · macOS** — [Merged PR #24](https://github.com/AlexSergey/fresher/pull/24)
+
+Fixed a disk usage report that counted the same APFS volume twice when a snapshot was mounted. Added regression tests to keep distinct volumes separate.
+
 ## How I work
 
 `Observe the workflow` → `Define the smallest valuable problem` → `Build an end-to-end slice` → `Evaluate real failure modes` → `Deploy into the existing process` → `Transfer capability`
