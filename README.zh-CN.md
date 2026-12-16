@@ -16,9 +16,11 @@ Shanghai · ShanghaiTech University · WhiteSailLabs
 
 | 项目 | 技术栈 | 解决的问题 | 已合并 PR |
 | --- | --- | --- | --- |
-| [**Taskdesk**](https://github.com/taskdeskdev/taskdesk)<br>★ 147 | TypeScript · Node.js | 同一服务进程并发导入同一会话时只创建一个任务，失败后仍可重试。 | [#2942](https://github.com/taskdeskdev/taskdesk/pull/2942) |
-| [**Cherry Studio**](https://github.com/CherryHQ/cherry-studio)<br>★ 54,434 | TypeScript · Vitest | 修正移除 URL 末尾 `#` 后的返回类型，并补充类型测试。 | [#27638](https://github.com/CherryHQ/cherry-studio/pull/27638) |
-| [**Fresher**](https://github.com/AlexSergey/fresher)<br>★ 513 | Rust · macOS | 修复 APFS 卷和快照同时挂载时磁盘用量被重复计算的问题。 | [#24](https://github.com/AlexSergey/fresher/pull/24) |
+| [**hi-harness**](https://github.com/hi-harness/hi-harness)<br>★ 482 | TypeScript | 保留中文日期区间的起止日期，让记忆检索覆盖完整时间段。 | [#365](https://github.com/hi-harness/hi-harness/pull/365) |
+| [**HawDB**](https://github.com/nowledge-co/hawdb)<br>★ 227 | Rust · Cypher | 让 `EXPLAIN` 显示向量索引实际使用的距离度量，修正一律显示为余弦的问题。 | [#2409](https://github.com/nowledge-co/hawdb/pull/2409) |
+| [**Taskdesk**](https://github.com/taskdeskdev/taskdesk)<br>★ 168 | TypeScript · Node.js | 同一服务进程并发导入同一会话时只创建一个任务，失败后仍可重试。 | [#2942](https://github.com/taskdeskdev/taskdesk/pull/2942) |
+| [**Cherry Studio**](https://github.com/CherryHQ/cherry-studio)<br>★ 54,463 | TypeScript · Vitest | 修正移除 URL 末尾 `#` 后的返回类型，并补充类型测试。 | [#27638](https://github.com/CherryHQ/cherry-studio/pull/27638) |
+| [**Fresher**](https://github.com/AlexSergey/fresher)<br>★ 512 | Rust · macOS | 修复 APFS 卷和快照同时挂载时磁盘用量被重复计算的问题。 | [#24](https://github.com/AlexSergey/fresher/pull/24) |
 
 <!-- contributions:end -->
 
