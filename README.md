@@ -16,19 +16,20 @@ Shanghai · ShanghaiTech University · WhiteSailLabs
 
 | Project | Stack | What changed | Merged PR |
 | --- | --- | --- | --- |
-| [**Fresher**](https://github.com/AlexSergey/fresher)<br>★ 512 | Rust · macOS | Added checks to identify uv’s default macOS package cache and skip look-alike directories. | [#25](https://github.com/AlexSergey/fresher/pull/25) |
-| [**P-Accept**](https://github.com/mikutyan4/P-Accept)<br>★ 1,229 | Python · JSONL | Kept new evaluation results readable when resuming a checkpoint after an interrupted write. | [#124](https://github.com/mikutyan4/P-Accept/pull/124) |
-| [**hi-harness**](https://github.com/hi-harness/hi-harness)<br>★ 510 | TypeScript | Kept both dates in Chinese date-range queries so memory search covers the full interval. | [#365](https://github.com/hi-harness/hi-harness/pull/365) |
+| [**MemWhale**](https://github.com/wuisabel-gif/MemWhale)<br>★ 168 | Rust | feat\(desktop\): filter search by agent, source and local dates before ranking | [#897](https://github.com/wuisabel-gif/MemWhale/pull/897) |
+| [**Fresher**](https://github.com/AlexSergey/fresher)<br>★ 511 | Rust · macOS | Added checks to identify uv’s default macOS package cache and skip look-alike directories. | [#25](https://github.com/AlexSergey/fresher/pull/25) |
+| [**P-Accept**](https://github.com/mikutyan4/P-Accept)<br>★ 1,357 | Python · JSONL | Kept new evaluation results readable when resuming a checkpoint after an interrupted write. | [#124](https://github.com/mikutyan4/P-Accept/pull/124) |
+| [**hi-harness**](https://github.com/hi-harness/hi-harness)<br>★ 572 | TypeScript | Kept both dates in Chinese date-range queries so memory search covers the full interval. | [#365](https://github.com/hi-harness/hi-harness/pull/365) |
 | [**HawDB**](https://github.com/nowledge-co/hawdb)<br>★ 227 | Rust · Cypher | Made `EXPLAIN` report the vector index’s actual distance metric instead of always showing cosine. | [#2409](https://github.com/nowledge-co/hawdb/pull/2409) |
-| [**Taskdesk**](https://github.com/taskdeskdev/taskdesk)<br>★ 180 | TypeScript · Node.js | Prevented duplicate tasks when one server process imports a session concurrently. Failed imports remain retryable. | [#2942](https://github.com/taskdeskdev/taskdesk/pull/2942) |
-| [**Cherry Studio**](https://github.com/CherryHQ/cherry-studio)<br>★ 54,474 | TypeScript · Vitest | Fixed an incorrect TypeScript return type for URLs stripped of a trailing `#` and added a type test. | [#27638](https://github.com/CherryHQ/cherry-studio/pull/27638) |
+| [**Taskdesk**](https://github.com/taskdeskdev/taskdesk)<br>★ 205 | TypeScript · Node.js | Prevented duplicate tasks when one server process imports a session concurrently. Failed imports remain retryable. | [#2942](https://github.com/taskdeskdev/taskdesk/pull/2942) |
 
 <details>
-<summary>Earlier contributions (1)</summary>
+<summary>Earlier contributions (2)</summary>
 
 | Project | Stack | What changed | Merged PR |
 | --- | --- | --- | --- |
-| [**Fresher**](https://github.com/AlexSergey/fresher)<br>★ 512 | Rust · macOS | Stopped disk reports from counting an APFS volume twice when its snapshot was also mounted. | [#24](https://github.com/AlexSergey/fresher/pull/24) |
+| [**Cherry Studio**](https://github.com/CherryHQ/cherry-studio)<br>★ 54,529 | TypeScript · Vitest | Fixed an incorrect TypeScript return type for URLs stripped of a trailing `#` and added a type test. | [#27638](https://github.com/CherryHQ/cherry-studio/pull/27638) |
+| [**Fresher**](https://github.com/AlexSergey/fresher)<br>★ 511 | Rust · macOS | Stopped disk reports from counting an APFS volume twice when its snapshot was also mounted. | [#24](https://github.com/AlexSergey/fresher/pull/24) |
 
 </details>
 
