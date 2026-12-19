@@ -16,22 +16,24 @@ Shanghai · ShanghaiTech University · WhiteSailLabs
 
 | 项目 | 技术栈 | 解决的问题 | 已合并 PR |
 | --- | --- | --- | --- |
-| [**MemWhale**](https://github.com/wuisabel-gif/MemWhale)<br>★ 170 | Rust | feat\(doctor\): report install and integration checks as status-only JSON | [#899](https://github.com/wuisabel-gif/MemWhale/pull/899) |
-| [**MemWhale**](https://github.com/wuisabel-gif/MemWhale)<br>★ 170 | Rust | feat\(knowledge\): preview imports against review history with --dry-run | [#900](https://github.com/wuisabel-gif/MemWhale/pull/900) |
-| [**MemWhale**](https://github.com/wuisabel-gif/MemWhale)<br>★ 170 | Rust | feat\(recap\): export a Markdown standup report with --markdown | [#898](https://github.com/wuisabel-gif/MemWhale/pull/898) |
-| [**MemWhale**](https://github.com/wuisabel-gif/MemWhale)<br>★ 170 | Rust | feat\(desktop\): filter search by agent, source and local dates before ranking | [#897](https://github.com/wuisabel-gif/MemWhale/pull/897) |
-| [**Fresher**](https://github.com/AlexSergey/fresher)<br>★ 511 | Rust · macOS | 识别 macOS 上 uv 的默认软件包缓存，并跳过结构相似的无关目录。 | [#25](https://github.com/AlexSergey/fresher/pull/25) |
-| [**P-Accept**](https://github.com/mikutyan4/P-Accept)<br>★ 1,364 | Python · JSONL | 修复评测记录写入中断后，续跑产生的新结果在重启时无法读取的问题。 | [#124](https://github.com/mikutyan4/P-Accept/pull/124) |
+| [**MemWhale**](https://github.com/wuisabel-gif/MemWhale)<br>★ 169 | Rust | feat\(mcp\): browse project memories in paged search results for Rho | [#904](https://github.com/wuisabel-gif/MemWhale/pull/904) |
+| [**MemWhale**](https://github.com/wuisabel-gif/MemWhale)<br>★ 169 | Rust | feat\(desktop\): announce pending memory searches in a live status region | [#903](https://github.com/wuisabel-gif/MemWhale/pull/903) |
+| [**MemWhale**](https://github.com/wuisabel-gif/MemWhale)<br>★ 169 | Rust | feat\(doctor\): report install and integration checks as status-only JSON | [#899](https://github.com/wuisabel-gif/MemWhale/pull/899) |
+| [**MemWhale**](https://github.com/wuisabel-gif/MemWhale)<br>★ 169 | Rust | feat\(knowledge\): preview imports against review history with --dry-run | [#900](https://github.com/wuisabel-gif/MemWhale/pull/900) |
+| [**MemWhale**](https://github.com/wuisabel-gif/MemWhale)<br>★ 169 | Rust | feat\(recap\): export a Markdown standup report with --markdown | [#898](https://github.com/wuisabel-gif/MemWhale/pull/898) |
+| [**MemWhale**](https://github.com/wuisabel-gif/MemWhale)<br>★ 169 | Rust | feat\(desktop\): filter search by agent, source and local dates before ranking | [#897](https://github.com/wuisabel-gif/MemWhale/pull/897) |
 
 <details>
-<summary>更早的贡献 (5)</summary>
+<summary>更早的贡献 (7)</summary>
 
 | 项目 | 技术栈 | 解决的问题 | 已合并 PR |
 | --- | --- | --- | --- |
-| [**hi-harness**](https://github.com/hi-harness/hi-harness)<br>★ 573 | TypeScript | 保留中文日期区间的起止日期，让记忆检索覆盖完整时间段。 | [#365](https://github.com/hi-harness/hi-harness/pull/365) |
+| [**Fresher**](https://github.com/AlexSergey/fresher)<br>★ 511 | Rust · macOS | 识别 macOS 上 uv 的默认软件包缓存，并跳过结构相似的无关目录。 | [#25](https://github.com/AlexSergey/fresher/pull/25) |
+| [**P-Accept**](https://github.com/mikutyan4/P-Accept)<br>★ 1,368 | Python · JSONL | 修复评测记录写入中断后，续跑产生的新结果在重启时无法读取的问题。 | [#124](https://github.com/mikutyan4/P-Accept/pull/124) |
+| [**hi-harness**](https://github.com/hi-harness/hi-harness)<br>★ 577 | TypeScript | 保留中文日期区间的起止日期，让记忆检索覆盖完整时间段。 | [#365](https://github.com/hi-harness/hi-harness/pull/365) |
 | [**HawDB**](https://github.com/nowledge-co/hawdb)<br>★ 227 | Rust · Cypher | 让 `EXPLAIN` 显示向量索引实际使用的距离度量，修正一律显示为余弦的问题。 | [#2409](https://github.com/nowledge-co/hawdb/pull/2409) |
-| [**dreamshift**](https://github.com/dreamshiftdev/dreamshift)<br>★ 212 | TypeScript | Prevent concurrent imports from creating two tasks for one session | [#2942](https://github.com/dreamshiftdev/dreamshift/pull/2942) |
-| [**Cherry Studio**](https://github.com/CherryHQ/cherry-studio)<br>★ 54,539 | TypeScript · Vitest | 修正移除 URL 末尾 `#` 后的返回类型，并补充类型测试。 | [#27638](https://github.com/CherryHQ/cherry-studio/pull/27638) |
+| [**dreamshift**](https://github.com/dreamshiftdev/dreamshift)<br>★ 216 | TypeScript | Prevent concurrent imports from creating two tasks for one session | [#2942](https://github.com/dreamshiftdev/dreamshift/pull/2942) |
+| [**Cherry Studio**](https://github.com/CherryHQ/cherry-studio)<br>★ 54,551 | TypeScript · Vitest | 修正移除 URL 末尾 `#` 后的返回类型，并补充类型测试。 | [#27638](https://github.com/CherryHQ/cherry-studio/pull/27638) |
 | [**Fresher**](https://github.com/AlexSergey/fresher)<br>★ 511 | Rust · macOS | 修复 APFS 卷和快照同时挂载时磁盘用量被重复计算的问题。 | [#24](https://github.com/AlexSergey/fresher/pull/24) |
 
 </details>
