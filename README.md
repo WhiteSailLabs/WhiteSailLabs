@@ -16,25 +16,28 @@ Shanghai · ShanghaiTech University · WhiteSailLabs
 
 | Project | Stack | What changed | Merged PR |
 | --- | --- | --- | --- |
-| [**MemWhale**](https://github.com/wuisabel-gif/MemWhale)<br>★ 169 | Rust | feat\(mcp\): browse project memories in paged search results for Rho | [#904](https://github.com/wuisabel-gif/MemWhale/pull/904) |
-| [**MemWhale**](https://github.com/wuisabel-gif/MemWhale)<br>★ 169 | Rust | feat\(desktop\): announce pending memory searches in a live status region | [#903](https://github.com/wuisabel-gif/MemWhale/pull/903) |
-| [**MemWhale**](https://github.com/wuisabel-gif/MemWhale)<br>★ 169 | Rust | feat\(doctor\): report install and integration checks as status-only JSON | [#899](https://github.com/wuisabel-gif/MemWhale/pull/899) |
-| [**MemWhale**](https://github.com/wuisabel-gif/MemWhale)<br>★ 169 | Rust | feat\(knowledge\): preview imports against review history with --dry-run | [#900](https://github.com/wuisabel-gif/MemWhale/pull/900) |
-| [**MemWhale**](https://github.com/wuisabel-gif/MemWhale)<br>★ 169 | Rust | feat\(recap\): export a Markdown standup report with --markdown | [#898](https://github.com/wuisabel-gif/MemWhale/pull/898) |
-| [**MemWhale**](https://github.com/wuisabel-gif/MemWhale)<br>★ 169 | Rust | feat\(desktop\): filter search by agent, source and local dates before ranking | [#897](https://github.com/wuisabel-gif/MemWhale/pull/897) |
+| [**MemWhale**](https://github.com/wuisabel-gif/MemWhale)<br>★ 192 | Rust | feat\(powershell\): complete Claude integration flags and SSH host aliases | [#930](https://github.com/wuisabel-gif/MemWhale/pull/930) |
+| [**MemWhale**](https://github.com/wuisabel-gif/MemWhale)<br>★ 192 | Rust | feat\(knowledge\): recognize German statements during import | [#926](https://github.com/wuisabel-gif/MemWhale/pull/926) |
+| [**MemWhale**](https://github.com/wuisabel-gif/MemWhale)<br>★ 192 | Rust | feat\(rho\): preview and confirm selected text before saving project memory | [#925](https://github.com/wuisabel-gif/MemWhale/pull/925) |
+| [**MemWhale**](https://github.com/wuisabel-gif/MemWhale)<br>★ 192 | Rust | feat\(mcp\): browse project memories in paged search results for Rho | [#904](https://github.com/wuisabel-gif/MemWhale/pull/904) |
+| [**MemWhale**](https://github.com/wuisabel-gif/MemWhale)<br>★ 192 | Rust | feat\(desktop\): announce pending memory searches in a live status region | [#903](https://github.com/wuisabel-gif/MemWhale/pull/903) |
+| [**MemWhale**](https://github.com/wuisabel-gif/MemWhale)<br>★ 192 | Rust | feat\(doctor\): report install and integration checks as status-only JSON | [#899](https://github.com/wuisabel-gif/MemWhale/pull/899) |
 
 <details>
-<summary>Earlier contributions (7)</summary>
+<summary>Earlier contributions (10)</summary>
 
 | Project | Stack | What changed | Merged PR |
 | --- | --- | --- | --- |
-| [**Fresher**](https://github.com/AlexSergey/fresher)<br>★ 511 | Rust · macOS | Added checks to identify uv’s default macOS package cache and skip look-alike directories. | [#25](https://github.com/AlexSergey/fresher/pull/25) |
-| [**P-Accept**](https://github.com/mikutyan4/P-Accept)<br>★ 1,368 | Python · JSONL | Kept new evaluation results readable when resuming a checkpoint after an interrupted write. | [#124](https://github.com/mikutyan4/P-Accept/pull/124) |
-| [**hi-harness**](https://github.com/hi-harness/hi-harness)<br>★ 577 | TypeScript | Kept both dates in Chinese date-range queries so memory search covers the full interval. | [#365](https://github.com/hi-harness/hi-harness/pull/365) |
-| [**HawDB**](https://github.com/nowledge-co/hawdb)<br>★ 227 | Rust · Cypher | Made `EXPLAIN` report the vector index’s actual distance metric instead of always showing cosine. | [#2409](https://github.com/nowledge-co/hawdb/pull/2409) |
-| [**dreamshift**](https://github.com/dreamshiftdev/dreamshift)<br>★ 216 | TypeScript | Prevent concurrent imports from creating two tasks for one session | [#2942](https://github.com/dreamshiftdev/dreamshift/pull/2942) |
-| [**Cherry Studio**](https://github.com/CherryHQ/cherry-studio)<br>★ 54,551 | TypeScript · Vitest | Fixed an incorrect TypeScript return type for URLs stripped of a trailing `#` and added a type test. | [#27638](https://github.com/CherryHQ/cherry-studio/pull/27638) |
-| [**Fresher**](https://github.com/AlexSergey/fresher)<br>★ 511 | Rust · macOS | Stopped disk reports from counting an APFS volume twice when its snapshot was also mounted. | [#24](https://github.com/AlexSergey/fresher/pull/24) |
+| [**MemWhale**](https://github.com/wuisabel-gif/MemWhale)<br>★ 192 | Rust | feat\(knowledge\): preview imports against review history with --dry-run | [#900](https://github.com/wuisabel-gif/MemWhale/pull/900) |
+| [**MemWhale**](https://github.com/wuisabel-gif/MemWhale)<br>★ 192 | Rust | feat\(recap\): export a Markdown standup report with --markdown | [#898](https://github.com/wuisabel-gif/MemWhale/pull/898) |
+| [**MemWhale**](https://github.com/wuisabel-gif/MemWhale)<br>★ 192 | Rust | feat\(desktop\): filter search by agent, source and local dates before ranking | [#897](https://github.com/wuisabel-gif/MemWhale/pull/897) |
+| [**Fresher**](https://github.com/AlexSergey/fresher)<br>★ 513 | Rust · macOS | Added checks to identify uv’s default macOS package cache and skip look-alike directories. | [#25](https://github.com/AlexSergey/fresher/pull/25) |
+| [**P-Accept**](https://github.com/mikutyan4/P-Accept)<br>★ 1,512 | Python · JSONL | Kept new evaluation results readable when resuming a checkpoint after an interrupted write. | [#124](https://github.com/mikutyan4/P-Accept/pull/124) |
+| [**hi-harness**](https://github.com/hi-harness/hi-harness)<br>★ 597 | TypeScript | Kept both dates in Chinese date-range queries so memory search covers the full interval. | [#365](https://github.com/hi-harness/hi-harness/pull/365) |
+| [**HawDB**](https://github.com/nowledge-co/hawdb)<br>★ 228 | Rust · Cypher | Made `EXPLAIN` report the vector index’s actual distance metric instead of always showing cosine. | [#2409](https://github.com/nowledge-co/hawdb/pull/2409) |
+| [**dreamshift**](https://github.com/dreamshiftdev/dreamshift)<br>★ 288 | TypeScript | Prevent concurrent imports from creating two tasks for one session | [#2942](https://github.com/dreamshiftdev/dreamshift/pull/2942) |
+| [**Cherry Studio**](https://github.com/CherryHQ/cherry-studio)<br>★ 54,662 | TypeScript · Vitest | Fixed an incorrect TypeScript return type for URLs stripped of a trailing `#` and added a type test. | [#27638](https://github.com/CherryHQ/cherry-studio/pull/27638) |
+| [**Fresher**](https://github.com/AlexSergey/fresher)<br>★ 513 | Rust · macOS | Stopped disk reports from counting an APFS volume twice when its snapshot was also mounted. | [#24](https://github.com/AlexSergey/fresher/pull/24) |
 
 </details>
 
