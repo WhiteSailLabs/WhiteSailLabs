@@ -16,43 +16,44 @@ Shanghai · ShanghaiTech University · WhiteSailLabs
 
 | Project | Stack | What changed | Merged PR |
 | --- | --- | --- | --- |
+| [**tokensave-core**](https://github.com/tokensave-dev/tokensave-core)<br>★ 1 | Rust | feat\(java\): index local and anonymous classes inside initializers | [#121](https://github.com/tokensave-dev/tokensave-core/pull/121) |
 | [**backlot**](https://github.com/brekkylab/backlot)<br>★ 235 | Python | github: issue searches include comments and match joined words within one field | [#2079](https://github.com/brekkylab/backlot/pull/2079) |
-| [**ansvisor**](https://github.com/ansvisor/ansvisor)<br>★ 282 | TypeScript | feat: check section length in site audits | [#3581](https://github.com/ansvisor/ansvisor/pull/3581) |
-| [**revora**](https://github.com/d-kavinraja/revora)<br>★ 137 | Python | feat\(usage\): manage scoped cost budgets in usage settings | [#131](https://github.com/d-kavinraja/revora/pull/131) |
-| [**MemWhale**](https://github.com/wuisabel-gif/MemWhale)<br>★ 204 | Rust | feat\(dashboard\): inspect one imported GitHub PR revision offline | [#947](https://github.com/wuisabel-gif/MemWhale/pull/947) |
-| [**MemWhale**](https://github.com/wuisabel-gif/MemWhale)<br>★ 204 | Rust | feat\(mcp\): read an imported GitHub PR for the active repository | [#946](https://github.com/wuisabel-gif/MemWhale/pull/946) |
-| [**MemWhale**](https://github.com/wuisabel-gif/MemWhale)<br>★ 204 | Rust | feat\(api\): read an imported GitHub PR snapshot by repository and revision | [#945](https://github.com/wuisabel-gif/MemWhale/pull/945) |
+| [**ansvisor**](https://github.com/ansvisor/ansvisor)<br>★ 284 | TypeScript | feat: check section length in site audits | [#3581](https://github.com/ansvisor/ansvisor/pull/3581) |
+| [**revora**](https://github.com/d-kavinraja/revora)<br>★ 139 | Python | feat\(usage\): manage scoped cost budgets in usage settings | [#131](https://github.com/d-kavinraja/revora/pull/131) |
+| [**MemWhale**](https://github.com/wuisabel-gif/MemWhale)<br>★ 208 | Rust | feat\(dashboard\): inspect one imported GitHub PR revision offline | [#947](https://github.com/wuisabel-gif/MemWhale/pull/947) |
+| [**MemWhale**](https://github.com/wuisabel-gif/MemWhale)<br>★ 208 | Rust | feat\(mcp\): read an imported GitHub PR for the active repository | [#946](https://github.com/wuisabel-gif/MemWhale/pull/946) |
 
 <details>
-<summary>Earlier contributions (26)</summary>
+<summary>Earlier contributions (27)</summary>
 
 | Project | Stack | What changed | Merged PR |
 | --- | --- | --- | --- |
+| [**MemWhale**](https://github.com/wuisabel-gif/MemWhale)<br>★ 208 | Rust | feat\(api\): read an imported GitHub PR snapshot by repository and revision | [#945](https://github.com/wuisabel-gif/MemWhale/pull/945) |
 | [**tokensave-core**](https://github.com/tokensave-dev/tokensave-core)<br>★ 1 | Rust | feat\(extraction\): index Vue Options API members and local calls | [#115](https://github.com/tokensave-dev/tokensave-core/pull/115) |
-| [**MemWhale**](https://github.com/wuisabel-gif/MemWhale)<br>★ 204 | Rust | feat\(context\): hand off one imported GitHub PR snapshot offline | [#944](https://github.com/wuisabel-gif/MemWhale/pull/944) |
-| [**MemWhale**](https://github.com/wuisabel-gif/MemWhale)<br>★ 204 | Rust | feat\(github\): import PR metadata and search CI evidence offline | [#943](https://github.com/wuisabel-gif/MemWhale/pull/943) |
-| [**dsh-agy-link**](https://github.com/amlyczz/dsh-agy-link)<br>★ 354 | TypeScript | feat\(bridge\): let agy handle web search and fetch natively | [#419](https://github.com/amlyczz/dsh-agy-link/pull/419) |
-| [**MemWhale**](https://github.com/wuisabel-gif/MemWhale)<br>★ 204 | Rust | feat\(recovery\): create and restore verified local checkpoints | [#941](https://github.com/wuisabel-gif/MemWhale/pull/941) |
-| [**MemWhale**](https://github.com/wuisabel-gif/MemWhale)<br>★ 204 | Rust | feat\(knowledge\): recognize Brazilian Portuguese statements during import | [#940](https://github.com/wuisabel-gif/MemWhale/pull/940) |
-| [**MemWhale**](https://github.com/wuisabel-gif/MemWhale)<br>★ 204 | Rust | feat\(knowledge\): recognize French statements during import | [#939](https://github.com/wuisabel-gif/MemWhale/pull/939) |
-| [**MemWhale**](https://github.com/wuisabel-gif/MemWhale)<br>★ 204 | Rust | feat\(knowledge\): recognize Arabic statements during import | [#938](https://github.com/wuisabel-gif/MemWhale/pull/938) |
-| [**MemWhale**](https://github.com/wuisabel-gif/MemWhale)<br>★ 204 | Rust | feat\(rho\): confirm an expiring memory preview before insertion | [#934](https://github.com/wuisabel-gif/MemWhale/pull/934) |
-| [**MemWhale**](https://github.com/wuisabel-gif/MemWhale)<br>★ 204 | Rust | feat\(rho\): select and deduplicate project excerpts across agents | [#931](https://github.com/wuisabel-gif/MemWhale/pull/931) |
-| [**MemWhale**](https://github.com/wuisabel-gif/MemWhale)<br>★ 204 | Rust | feat\(powershell\): complete Claude integration flags and SSH host aliases | [#930](https://github.com/wuisabel-gif/MemWhale/pull/930) |
-| [**MemWhale**](https://github.com/wuisabel-gif/MemWhale)<br>★ 204 | Rust | feat\(knowledge\): recognize German statements during import | [#926](https://github.com/wuisabel-gif/MemWhale/pull/926) |
-| [**MemWhale**](https://github.com/wuisabel-gif/MemWhale)<br>★ 204 | Rust | feat\(rho\): preview and confirm selected text before saving project memory | [#925](https://github.com/wuisabel-gif/MemWhale/pull/925) |
-| [**MemWhale**](https://github.com/wuisabel-gif/MemWhale)<br>★ 204 | Rust | feat\(mcp\): browse project memories in paged search results for Rho | [#904](https://github.com/wuisabel-gif/MemWhale/pull/904) |
-| [**MemWhale**](https://github.com/wuisabel-gif/MemWhale)<br>★ 204 | Rust | feat\(desktop\): announce pending memory searches in a live status region | [#903](https://github.com/wuisabel-gif/MemWhale/pull/903) |
-| [**MemWhale**](https://github.com/wuisabel-gif/MemWhale)<br>★ 204 | Rust | feat\(doctor\): report install and integration checks as status-only JSON | [#899](https://github.com/wuisabel-gif/MemWhale/pull/899) |
-| [**MemWhale**](https://github.com/wuisabel-gif/MemWhale)<br>★ 204 | Rust | feat\(knowledge\): preview imports against review history with --dry-run | [#900](https://github.com/wuisabel-gif/MemWhale/pull/900) |
-| [**MemWhale**](https://github.com/wuisabel-gif/MemWhale)<br>★ 204 | Rust | feat\(recap\): export a Markdown standup report with --markdown | [#898](https://github.com/wuisabel-gif/MemWhale/pull/898) |
-| [**MemWhale**](https://github.com/wuisabel-gif/MemWhale)<br>★ 204 | Rust | feat\(desktop\): filter search by agent, source and local dates before ranking | [#897](https://github.com/wuisabel-gif/MemWhale/pull/897) |
+| [**MemWhale**](https://github.com/wuisabel-gif/MemWhale)<br>★ 208 | Rust | feat\(context\): hand off one imported GitHub PR snapshot offline | [#944](https://github.com/wuisabel-gif/MemWhale/pull/944) |
+| [**MemWhale**](https://github.com/wuisabel-gif/MemWhale)<br>★ 208 | Rust | feat\(github\): import PR metadata and search CI evidence offline | [#943](https://github.com/wuisabel-gif/MemWhale/pull/943) |
+| [**dsh-agy-link**](https://github.com/amlyczz/dsh-agy-link)<br>★ 355 | TypeScript | feat\(bridge\): let agy handle web search and fetch natively | [#419](https://github.com/amlyczz/dsh-agy-link/pull/419) |
+| [**MemWhale**](https://github.com/wuisabel-gif/MemWhale)<br>★ 208 | Rust | feat\(recovery\): create and restore verified local checkpoints | [#941](https://github.com/wuisabel-gif/MemWhale/pull/941) |
+| [**MemWhale**](https://github.com/wuisabel-gif/MemWhale)<br>★ 208 | Rust | feat\(knowledge\): recognize Brazilian Portuguese statements during import | [#940](https://github.com/wuisabel-gif/MemWhale/pull/940) |
+| [**MemWhale**](https://github.com/wuisabel-gif/MemWhale)<br>★ 208 | Rust | feat\(knowledge\): recognize French statements during import | [#939](https://github.com/wuisabel-gif/MemWhale/pull/939) |
+| [**MemWhale**](https://github.com/wuisabel-gif/MemWhale)<br>★ 208 | Rust | feat\(knowledge\): recognize Arabic statements during import | [#938](https://github.com/wuisabel-gif/MemWhale/pull/938) |
+| [**MemWhale**](https://github.com/wuisabel-gif/MemWhale)<br>★ 208 | Rust | feat\(rho\): confirm an expiring memory preview before insertion | [#934](https://github.com/wuisabel-gif/MemWhale/pull/934) |
+| [**MemWhale**](https://github.com/wuisabel-gif/MemWhale)<br>★ 208 | Rust | feat\(rho\): select and deduplicate project excerpts across agents | [#931](https://github.com/wuisabel-gif/MemWhale/pull/931) |
+| [**MemWhale**](https://github.com/wuisabel-gif/MemWhale)<br>★ 208 | Rust | feat\(powershell\): complete Claude integration flags and SSH host aliases | [#930](https://github.com/wuisabel-gif/MemWhale/pull/930) |
+| [**MemWhale**](https://github.com/wuisabel-gif/MemWhale)<br>★ 208 | Rust | feat\(knowledge\): recognize German statements during import | [#926](https://github.com/wuisabel-gif/MemWhale/pull/926) |
+| [**MemWhale**](https://github.com/wuisabel-gif/MemWhale)<br>★ 208 | Rust | feat\(rho\): preview and confirm selected text before saving project memory | [#925](https://github.com/wuisabel-gif/MemWhale/pull/925) |
+| [**MemWhale**](https://github.com/wuisabel-gif/MemWhale)<br>★ 208 | Rust | feat\(mcp\): browse project memories in paged search results for Rho | [#904](https://github.com/wuisabel-gif/MemWhale/pull/904) |
+| [**MemWhale**](https://github.com/wuisabel-gif/MemWhale)<br>★ 208 | Rust | feat\(desktop\): announce pending memory searches in a live status region | [#903](https://github.com/wuisabel-gif/MemWhale/pull/903) |
+| [**MemWhale**](https://github.com/wuisabel-gif/MemWhale)<br>★ 208 | Rust | feat\(doctor\): report install and integration checks as status-only JSON | [#899](https://github.com/wuisabel-gif/MemWhale/pull/899) |
+| [**MemWhale**](https://github.com/wuisabel-gif/MemWhale)<br>★ 208 | Rust | feat\(knowledge\): preview imports against review history with --dry-run | [#900](https://github.com/wuisabel-gif/MemWhale/pull/900) |
+| [**MemWhale**](https://github.com/wuisabel-gif/MemWhale)<br>★ 208 | Rust | feat\(recap\): export a Markdown standup report with --markdown | [#898](https://github.com/wuisabel-gif/MemWhale/pull/898) |
+| [**MemWhale**](https://github.com/wuisabel-gif/MemWhale)<br>★ 208 | Rust | feat\(desktop\): filter search by agent, source and local dates before ranking | [#897](https://github.com/wuisabel-gif/MemWhale/pull/897) |
 | [**Fresher**](https://github.com/AlexSergey/fresher)<br>★ 518 | Rust · macOS | Added checks to identify uv’s default macOS package cache and skip look-alike directories. | [#25](https://github.com/AlexSergey/fresher/pull/25) |
-| [**P-Accept**](https://github.com/mikutyan4/P-Accept)<br>★ 1,594 | Python · JSONL | Kept new evaluation results readable when resuming a checkpoint after an interrupted write. | [#124](https://github.com/mikutyan4/P-Accept/pull/124) |
-| [**hi-harness**](https://github.com/hi-harness/hi-harness)<br>★ 637 | TypeScript | Kept both dates in Chinese date-range queries so memory search covers the full interval. | [#365](https://github.com/hi-harness/hi-harness/pull/365) |
-| [**HawDB**](https://github.com/nowledge-co/hawdb)<br>★ 250 | Rust · Cypher | Made `EXPLAIN` report the vector index’s actual distance metric instead of always showing cosine. | [#2409](https://github.com/nowledge-co/hawdb/pull/2409) |
-| [**dreamshift**](https://github.com/dreamshiftdev/dreamshift)<br>★ 345 | TypeScript | Prevent concurrent imports from creating two tasks for one session | [#2942](https://github.com/dreamshiftdev/dreamshift/pull/2942) |
-| [**Cherry Studio**](https://github.com/CherryHQ/cherry-studio)<br>★ 54,706 | TypeScript · Vitest | Fixed an incorrect TypeScript return type for URLs stripped of a trailing `#` and added a type test. | [#27638](https://github.com/CherryHQ/cherry-studio/pull/27638) |
+| [**P-Accept**](https://github.com/mikutyan4/P-Accept)<br>★ 1,603 | Python · JSONL | Kept new evaluation results readable when resuming a checkpoint after an interrupted write. | [#124](https://github.com/mikutyan4/P-Accept/pull/124) |
+| [**hi-harness**](https://github.com/hi-harness/hi-harness)<br>★ 644 | TypeScript | Kept both dates in Chinese date-range queries so memory search covers the full interval. | [#365](https://github.com/hi-harness/hi-harness/pull/365) |
+| [**HawDB**](https://github.com/nowledge-co/hawdb)<br>★ 252 | Rust · Cypher | Made `EXPLAIN` report the vector index’s actual distance metric instead of always showing cosine. | [#2409](https://github.com/nowledge-co/hawdb/pull/2409) |
+| [**dreamshift**](https://github.com/dreamshiftdev/dreamshift)<br>★ 362 | TypeScript | Prevent concurrent imports from creating two tasks for one session | [#2942](https://github.com/dreamshiftdev/dreamshift/pull/2942) |
+| [**Cherry Studio**](https://github.com/CherryHQ/cherry-studio)<br>★ 54,719 | TypeScript · Vitest | Fixed an incorrect TypeScript return type for URLs stripped of a trailing `#` and added a type test. | [#27638](https://github.com/CherryHQ/cherry-studio/pull/27638) |
 | [**Fresher**](https://github.com/AlexSergey/fresher)<br>★ 518 | Rust · macOS | Stopped disk reports from counting an APFS volume twice when its snapshot was also mounted. | [#24](https://github.com/AlexSergey/fresher/pull/24) |
 
 </details>
