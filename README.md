@@ -5,7 +5,7 @@
   </picture>
 </a>
 
-[**Portfolio ↗**](https://portfolio.agentisfuture.com/) · [Products](#products) · [简体中文](https://github.com/WhiteSailLabs/WhiteSailLabs/blob/main/README.zh-CN.md)
+[**Portfolio ↗**](https://portfolio.agentisfuture.com/) · [Research](#digital-workers) · [Projects](#selected-projects) · [简体中文](https://github.com/WhiteSailLabs/WhiteSailLabs/blob/main/README.zh-CN.md)
 
 I’m Levan Chen, an **AI Native Builder**.
 
@@ -41,66 +41,64 @@ I’m Levan Chen, an **AI Native Builder**.
 
 <!-- contributions:end -->
 
-## Products
+## Digital workers
+
+**Can an agent reuse a method without inheriting permission to act?**
+
+In a local OrgOS demo, a second job reused the first job’s evidence check. It still had to ask for approval before writing its own file.
+
+[Read the study](research/README.md) · [Try one experiment in Chinese ↗](https://portfolio.agentisfuture.com/version-study.html) · [Download the bilingual lab ↓](https://github.com/WhiteSailLabs/WhiteSailLabs/raw/refs/heads/main/research/orgos-lab.zip)
+
+## Selected projects
 
 <table>
   <tr>
-    <td width="33%" valign="top">
+    <td width="50%" valign="top">
+      <a href="https://github.com/WhiteSailLabs/agentcheck/releases/tag/v0.2.0"><img width="100%" src="https://raw.githubusercontent.com/WhiteSailLabs/agentcheck/main/assets/cover-en.jpg" alt="AgentCheck"></a><br>
+      <strong>AgentCheck</strong><br>
+      <sub>A 15-second macOS check that separates disk writes by coding agents from writes by their child processes.</sub><br><br>
+      <a href="https://github.com/WhiteSailLabs/agentcheck/releases/tag/v0.2.0">Download ↗</a> · <a href="https://github.com/WhiteSailLabs/agentcheck">GitHub</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://whitesaillabs.github.io/whitesail-motion/"><img width="100%" src="https://raw.githubusercontent.com/WhiteSailLabs/whitesail-motion/main/docs/demo.gif" alt="WhiteSail Motion"></a><br>
+      <strong>WhiteSail Motion</strong><br>
+      <sub>Turn a screenshot or recording into a 15-second product video. Export an MP4 locally in Chrome.</sub><br><br>
+      <a href="https://whitesaillabs.github.io/whitesail-motion/">Try in Chrome ↗</a> · <a href="https://github.com/WhiteSailLabs/whitesail-motion">GitHub</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <a href="https://portfolio.agentisfuture.com/next-line/"><img width="100%" src="https://raw.githubusercontent.com/WhiteSailLabs/english-drama-showcase/main/cover.jpg" alt="Your Next Line"></a><br>
       <strong>Your Next Line</strong><br>
-      <sub>A drama that waits for your reply.</sub><br><br>
-      <a href="https://portfolio.agentisfuture.com/next-line/">Play ↗</a><br><a href="https://github.com/WhiteSailLabs/english-drama-showcase">GitHub</a>
+      <sub>You picked up the wrong suitcase. Three choices lead to two endings as you play the scene in English.</sub><br><br>
+      <a href="https://portfolio.agentisfuture.com/next-line/">Play ↗</a> · <a href="https://github.com/WhiteSailLabs/english-drama-showcase">Overview</a>
     </td>
-    <td width="33%" valign="top">
+    <td width="50%" valign="top">
       <a href="https://tarot.agentisfuture.com/"><img width="100%" src="https://raw.githubusercontent.com/WhiteSailLabs/tarot-showcase/main/cover.jpg" alt="Between Cards"></a><br>
       <strong>Between Cards</strong><br>
-      <sub>One relationship, seen through three cards.</sub><br><br>
-      <a href="https://tarot.agentisfuture.com/">Draw ↗</a><br><a href="https://github.com/WhiteSailLabs/tarot-showcase">GitHub</a>
-    </td>
-    <td width="33%" valign="top">
-      <a href="https://portfolio.agentisfuture.com/version-study.html"><img width="100%" src="https://raw.githubusercontent.com/WhiteSailLabs/orgos-showcase/main/cover.jpg" alt="OrgOS"></a><br>
-      <strong>OrgOS</strong><br>
-      <sub>If the plan changes, does approval still hold?</sub><br><br>
-      <a href="https://portfolio.agentisfuture.com/version-study.html">Run ↗</a><br><a href="https://github.com/WhiteSailLabs/orgos-showcase">GitHub</a>
+      <sub>Draw three cards with a hand gesture. Explore your perspective, theirs and where the relationship might go.</sub><br><br>
+      <a href="https://tarot.agentisfuture.com/">Draw ↗</a> · <a href="https://github.com/WhiteSailLabs/tarot-showcase">Overview</a>
     </td>
   </tr>
 </table>
 
-## Case studies
+## Engineering notes
 
-I tested each system on a closed test set or synthetic data. Each study documents the method and its limits.
-
-| Experiment | What I tested | Result |
-| --- | --- | --- |
-| [Knowledge Relay](case-studies/knowledge-relay.md) | Equipment knowledge retrieval with safe refusal | Closed-set retrieval improved from 15/40 to 40/40 |
-| [Local Asset Navigator](case-studies/local-asset-navigator.md) | Local document retrieval with directory boundaries | 6/20 improved to 9/20 after index scoping |
-| [Reconcile Agent](case-studies/reconcile-agent.md) | 600 generated POS rows and conservative matching rules | 569/600 correct decisions, zero incorrect automatic matches |
-| [Packaging Preflight](case-studies/packaging-preflight.md) | 12 structured package-copy fixtures and three rules | 7/7 injected issues found, zero false positives |
+- [**Reconcile Agent**](case-studies/reconcile-agent.md) · Why did the evaluator penalize a duplicate order sent for review?
+- [**Knowledge Relay**](case-studies/knowledge-relay.md) · A coffee machine question retrieved a spindle fault.
+- [**Local Asset Navigator**](case-studies/local-asset-navigator.md) · The search engine ranked its own test script first.
+- [**Packaging Preflight**](case-studies/packaging-preflight.md) · A label is off by 25 grams. Which number should change?
 
 <details>
-<summary>More projects and tools</summary>
+<summary>More projects</summary>
 
-- **[resume-job-agent](https://github.com/WhiteSailLabs/resume-job-agent)** — local-first FDE workflow for China job discovery, JD review, and evidence-grounded resume tailoring.
-- **[llm-obsidian-agent](https://github.com/WhiteSailLabs/llm-obsidian-agent)** — local LLM workspace that converts useful conversations into structured, user-owned knowledge.
-- **[daily-tech-research](https://github.com/WhiteSailLabs/daily-tech-research)** — repeatable research workflow for emerging technologies and applied AI systems.
-- **[shengbei-wish](https://github.com/WhiteSailLabs/shengbei-wish)** — browser-native interaction experiment built with React, Three.js, and gesture input.
-- **[awesome-ai-agent-interview](https://github.com/WhiteSailLabs/awesome-ai-agent-interview)** — notes and resources for reasoning about agent systems and engineering interviews.
-
-`Python` · `TypeScript` · `React` · `PyTorch` · `RAG` · `Tool Use` · `Multimodal AI` · `Evaluation` · `Local-first Deployment`
+- [Suzuo Creative Workbench](https://github.com/WhiteSailLabs/suzuo-creative-workbench) · From spoken briefs to 3D concept reviews
+- [LLM Obsidian Agent](https://github.com/WhiteSailLabs/llm-obsidian-agent) · Turn conversations into notes in a local vault
+- [Resume Job Agent](https://github.com/WhiteSailLabs/resume-job-agent) · Compare job requirements with experience locally
+- [Daily Tech Research](https://github.com/WhiteSailLabs/daily-tech-research) · A repeatable workflow for technology research
+- [Shengbei Wish](https://github.com/WhiteSailLabs/shengbei-wish) · Gesture controls for a 3D scene
+- [AI Agent Interview](https://github.com/WhiteSailLabs/awesome-ai-agent-interview) · Agent engineering interview notes
 
 </details>
 
-<details>
-<summary>How I build and evaluate agents</summary>
-
-I start where the work stalls. I build a working prototype, turn failures into tests, and decide which steps need human approval.
-
-1. Which task is too slow or expensive to do today?
-2. What can be automated, and when should the agent ask for help?
-3. Which examples would show that a change actually worked?
-4. How does it fit into the existing workflow?
-5. Can the team maintain it independently?
-
-</details>
-
-[Portfolio ↗](https://portfolio.agentisfuture.com/) · [Digital worker research](https://portfolio.agentisfuture.com/research.html)
+[Portfolio ↗](https://portfolio.agentisfuture.com/) · [Research agenda in Chinese ↗](https://portfolio.agentisfuture.com/research.html)

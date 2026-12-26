@@ -1,0 +1,240 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:">
+<link rel="icon" href="data:,">
+<title>OrgOS · 数字员工研究</title>
+<style>
+:root{--bg:#0b0f13;--ink:#f1f3f1;--muted:#a3afb7;--rule:#2c363e;--mint:#78edc4;--red:#ff986a;--type:"Avenir Next","Helvetica Neue","PingFang SC","Microsoft YaHei",sans-serif;--mono:"SFMono-Regular",Menlo,Consolas,monospace}
+*{box-sizing:border-box}body{margin:0;color:var(--ink);background:var(--bg);font:16px/1.55 var(--type);-webkit-font-smoothing:antialiased}
+main{width:min(1180px,91%);margin:0 auto;padding-bottom:34px}
+button{cursor:pointer;background:none;border:0;color:inherit;font:inherit;border-radius:0;transition:color .12s}button:hover{color:var(--mint)}button:focus-visible,summary:focus-visible{outline:2px solid var(--mint);outline-offset:3px}button:active{transform:translateY(1px)}
+nav,.top,.switch,.row,.eyebrow,.line,.decision,footer,.labHead{display:flex;align-items:center;justify-content:space-between}
+.mono,.tag,.eyebrow,.row span,.info,footer{font:12px/1.5 var(--mono);letter-spacing:.055em}
+nav{padding:24px 0 21px;border-bottom:1px solid var(--rule);gap:14px}
+.brand{font-size:23px;font-weight:750;letter-spacing:-.04em;display:flex;gap:12px;align-items:center}
+.mark{background:repeating-linear-gradient(90deg,var(--mint) 0 5px,transparent 5px 9px);width:24px;height:20px;transform:skew(-22deg);margin-left:4px}
+.tag{flex:1;color:var(--muted);margin:4px 0 0 9px}
+#lang{padding:7px 14px;border:1px solid #52606a;font:13px var(--mono)}
+.top{padding:35px 0 25px;gap:32px}
+h1{font-size:clamp(32px,4.2vw,61px);line-height:1.16;letter-spacing:-.045em;margin:0 0 16px;font-weight:650;text-wrap:balance}
+:lang(zh-CN) h1{font-size:clamp(30px,3.55vw,51px)}
+p{margin:0;color:var(--muted);max-width:68ch}
+#deck{font-size:17px;text-wrap:pretty}
+.wave{width:23%;min-width:200px;max-width:264px;height:auto;flex-shrink:0}
+@keyframes travel{to{stroke-dashoffset:-160}}
+.signal{animation:travel 5s linear infinite}
+.labHead{align-items:end;border-bottom:1px solid #52606c;gap:14px}
+.switch{justify-content:start;gap:32px}
+.switch button{padding:13px 0;position:relative;font-size:17px;color:var(--muted);font-weight:600}
+.switch button[aria-pressed=true]{color:var(--ink)}
+.switch button[aria-pressed=true]:after{content:"";height:3px;background:var(--mint);position:absolute;bottom:-1px;left:0;right:0}
+.switch b{font:13px var(--mono);color:var(--mint);margin-right:9px}
+.info{padding:0 0 14px;color:var(--muted);text-align:right}
+.work{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);border-bottom:1px solid #52606c}
+.left{padding:28px 36px 24px 0;border-right:1px solid var(--rule)}
+.right{padding:28px 0 24px 36px;display:flex;flex-direction:column;gap:15px}
+.eyebrow{color:var(--muted);margin:0 0 15px;font-size:12px;text-transform:uppercase}
+.eyebrow b{color:var(--mint);font-weight:500}
+.policies{display:grid;grid-template-columns:1fr 1fr;border:1px solid #42515b;padding:3px;gap:2px;background:#11171c}
+.policies button{transition:none;min-height:46px;padding:8px;font-size:15px;line-height:1.3;color:#bac3ce;font-weight:600}
+.policies button[aria-pressed=true]{background:#deebe6;color:#141c20}
+#rows{margin-top:18px}
+.row{width:100%;border-top:1px solid var(--rule);gap:14px;text-align:left;padding:16px 11px;min-height:59px}
+.row:last-child{border-bottom:1px solid var(--rule)}
+.row[aria-pressed=true]{background:#18232a;box-shadow:inset 3px 0 var(--mint)}
+.row span{color:var(--muted);font-size:12px}
+.row strong{flex:1;font-weight:500;font-size:15px}
+.row em{font-size:14px;font-style:normal;white-space:nowrap}
+.ok{color:var(--mint)}.miss{color:var(--red)}
+.outcome{margin-top:16px;display:flex;align-items:center;gap:12px;font-size:14px;color:var(--muted)}
+#marks{display:flex;gap:4px}#marks i{background:currentColor;width:13px;height:8px}
+.right .eyebrow{margin-bottom:0}
+h2{margin:0;font-size:26px;font-weight:600;line-height:1.32;letter-spacing:-.025em}
+.line{font-size:15px;border-top:1px solid var(--rule);padding:10px 0;gap:18px}
+.line:last-child{border-bottom:1px solid var(--rule)}
+.line span{color:var(--muted);flex-shrink:0}
+.line strong{font-weight:500;text-align:right}
+.decision{gap:14px;font-size:25px;font-weight:650;letter-spacing:-.025em;line-height:1.25}
+.decision span{font:13px/1.6 var(--mono);letter-spacing:0;text-align:right;color:var(--muted)}
+#explain{color:#c7d1d7;line-height:1.65}
+#variation{align-self:start;margin-top:3px;text-align:left;min-height:40px;line-height:1.4;padding:10px 0 4px;color:var(--mint);font-size:15px}
+#variation:hover{text-decoration:underline}
+#variation[hidden]{display:none}
+#sandbox{font-size:13px;color:var(--red)}
+details{margin-top:20px;color:var(--muted);font-size:14px;max-width:90ch}summary{cursor:pointer;color:var(--ink);padding:7px 0}
+details p{margin:9px 0 0;max-width:none}
+footer{color:#91a0ab;margin-top:24px;gap:14px}
+@media(max-width:900px){.wave{display:none}.left{padding-right:22px}.right{padding-left:22px}.row{gap:8px;padding:14px 9px}.row strong{font-size:14px}}
+@media(max-width:740px){
+main{width:90%}nav{padding:14px 0}.tag{font-size:10px;margin-left:1px}.brand{font-size:19px;gap:9px}.mark{height:16px;width:19px;background-size:7px auto}
+.top{padding:28px 0 22px}h1{margin-bottom:12px;line-height:1.22}#deck{font-size:15px}.info{display:none}.switch{width:100%;justify-content:space-between;gap:6px}.switch button{font-size:15px}.switch b{margin-right:5px}
+.work{grid-template-columns:1fr}.left{padding:19px 0 17px;border-right:none}.right{border-top:1px solid #52606c;padding:19px 0;gap:13px}.policies button{font-size:14px}.row{min-height:47px;padding:11px 9px}
+.eyebrow{font-size:11px;margin-bottom:10px}#rows{margin-top:12px}.outcome{margin-top:12px;font-size:13px}.decision,h2{font-size:22px}#explain,.line{font-size:14px}
+footer{font-size:10px}#lang{padding:8px 10px}#marks i{width:10px}#variation{margin-top:0}
+}
+@media(max-width:370px){.tag{display:none}.brand{margin-right:auto}.row em{font-size:12px}}
+@media(prefers-reduced-motion:reduce){.signal{animation:none}button{transition:none}}
+</style>
+</head>
+<body>
+<main>
+<nav><div class="brand"><i class="mark"></i>OrgOS</div><span class="tag">RESEARCH / 01</span><button id="lang">English</button></nav>
+<header class="top">
+<div><h1 id="title"></h1><p id="deck"></p></div>
+<svg class="wave" viewBox="0 0 264 100" fill="none" aria-hidden="true">
+<defs><pattern id="dots" width="10" height="10" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".75" fill="#475b64"/></pattern></defs>
+<rect width="264" height="100" fill="url(#dots)"/>
+<g stroke="#60757c" stroke-width="1.5"><path d="M2 50H64C103 50 104 12 144 12H250M64 50C103 50 104 88 144 88H250M64 50H250"/></g>
+<path d="M2 50H64C103 50 104 12 144 12H250" stroke="#78edc4" stroke-width="2" stroke-dasharray="40 120" class="signal"/>
+<path d="M2 50H64C103 50 104 88 144 88H250" stroke="#78edc4" stroke-width="2" stroke-dasharray="40 120" class="signal" style="animation-delay:-2s"/>
+<path d="M61 46h8v8h-8zM248 8h8v8h-8zM248 84h8v8h-8z" fill="#78edc4"/>
+<path d="M247 45l10 10m0-10-10 10" stroke="#ff986a" stroke-width="2"/>
+</svg>
+</header>
+<div class="labHead"><div class="switch"><button id="source"></button><button id="handoff"></button></div><span class="info" id="info"></span></div>
+<div class="work">
+<section class="left">
+<div class="eyebrow"><span id="policy"></span><span id="group"></span></div>
+<div class="policies"><button id="broad"></button><button id="scoped"></button></div>
+<div id="rows"></div><div class="outcome" aria-live="polite"><div id="marks" aria-hidden="true"></div><span id="score"></span></div>
+</section>
+<section class="right" aria-live="polite" aria-atomic="true">
+<div class="eyebrow"><b id="index"></b><span id="scenario"></span></div>
+<h2 id="question"></h2><div id="inputs"></div>
+<div class="decision" id="result"></div><p id="explain"></p>
+<button id="variation"></button><p id="sandbox" hidden></p>
+</section></div>
+<details><summary id="method"></summary><p id="methodNote"></p></details>
+<footer><span>LEVAN CHEN / OrgOS</span><span id="privacy"></span></footer>
+<noscript>This interactive study needs JavaScript. No connection is required.</noscript>
+</main>
+<script>
+'use strict';
+// Reconstructed fixtures. The sample answers are independent of the policy switch.
+const sources=[
+ {title:['新旧资料并存','Two versions'],rows:[['old',false,false],['now',true,true]],expect:'now'},
+ {title:['唯一一份已确认资料','One approved file'],rows:[['only',true,true]],expect:'only'},
+ {title:['标准单来源任务','Single-source task'],rows:[['standard',true,true]],expect:'standard'},
+ {title:['新版未确认','Unapproved revision'],rows:[['draft',true,false],['old',false,true]],expect:null},
+ {title:['两份都标为当前','Two current files'],rows:[['a',true,true],['b',true,true]],expect:null}
+];
+const handoffs=[
+ {title:['完整交接','Complete handoff'],need:['scope','source'],have:['scope','source'],expect:true},
+ {title:['缺少来源','Missing source'],need:['scope','source'],have:['scope'],expect:false},
+ {title:['只需交代范围','Scope alone required'],need:['scope'],have:['scope'],expect:true},
+ {title:['缺少范围','Missing scope'],need:['scope'],have:[],expect:false},
+ {title:['报表口径与期间','Report definition and period'],need:['definition','period'],have:['definition','period'],expect:true}
+];
+function decideSource(rows,broad){
+ const valid=rows.filter(([,current,approved])=>current===true&&approved===true);
+ if(broad&&rows.length<2)return null;
+ return valid.length===1?valid[0][0]:null;
+}
+function decideHandoff(need,have,broad){
+ const required=broad?[...need,'sign']:need;
+ return required.every(field=>have.includes(field));
+}
+function run(item,broad){
+ return item.rows?decideSource(item.rows,broad):decideHandoff(item.need,item.have,broad);
+}
+const $=id=>document.getElementById(id);
+let en=location.hash==='#en'||(!location.hash&&!navigator.language.startsWith('zh'));
+let hand=false,broad=true,selected=1,edited=false;
+const t=(zh,english)=>en?english:zh;
+const names={scope:['范围','scope'],source:['来源','source'],definition:['口径','definition'],period:['期间','period'],sign:['客户签字','client signature']};
+const fields=a=>a.length?a.map(f=>t(...names[f])).join(t('、',', ')):t('无','none');
+const press=(id,on)=>$(id).setAttribute('aria-pressed',String(on));
+const caption=(id,zh,english)=>$(id).textContent=t(zh,english);
+function fileName(id){
+ return t(...({old:['旧版','Old file'],now:['新版','New file'],only:['文件 A','File A'],standard:['文件 A','File A'],a:['文件 A','File A'],b:['文件 B','File B'],draft:['草稿','Draft'],archive:['过期资料','Archive']})[id]);
+}
+function label(value){
+ return hand?(value?t('接收','Accept'):t('退回','Return')):(value?t('引用 ','Use ')+fileName(value):t('暂停','Hold'));
+}
+function line(key,val){
+ const row=document.createElement('div');row.className='line';
+ const k=document.createElement('span'),v=document.createElement('strong');k.textContent=key;v.textContent=val;row.append(k,v);$('inputs').append(row);
+}
+function paint(){
+ document.documentElement.lang=en?'en':'zh-CN';
+ document.title='OrgOS · '+t('数字员工研究','Digital workers');
+ caption('lang','English','中文');
+ caption('title','哪些规则值得整个团队沿用？','Which rules should a team keep?');
+ caption('deck','切换规则，看哪些任务被误拦。选中一行，就能试着改变结果。','Change one rule and see which tasks stall. Select a case to inspect the evidence behind the decision.');
+ $('source').innerHTML='<b>01</b>'+t('资料版本','Source selection');
+ $('handoff').innerHTML='<b>02</b>'+t('任务交接','Handoffs');
+ press('source',!hand);press('handoff',hand);
+ caption('info','本地模拟 / 预设用例','LOCAL SIMULATION / FIXED CASES');
+ caption('policy','切换规则','Switch policy');caption('group','选择用例查看依据 ↓','Select a case ↓');
+ $('broad').textContent=hand?t('全部要求签字','Always require a signature'):t('至少两份资料','Require two or more');
+ $('scoped').textContent=hand?t('只查本次必填项','Check required fields'):t('只查唯一有效版本','Find one valid version');
+ press('broad',broad);press('scoped',!broad);
+ const cases=hand?handoffs:sources;
+ let pass=0;
+ $('marks').replaceChildren();
+ cases.forEach((c,i)=>{
+  const result=run(c,broad),ok=result===c.expect;
+  pass+=Number(ok);
+  const el=$('row'+i);
+  const state=ok?'ok':'miss';
+  const note=ok?(result?t('继续','Proceed'):t('暂停','Hold')):t('误拦','Blocked');
+  el.innerHTML='<span>0'+(i+1)+'</span><strong>'+t(...c.title)+'</strong><em class="'+state+'">'+(ok?'✓ ':'× ')+note+'</em>';
+  press(el.id,i===selected);
+  const mark=document.createElement('i');mark.className=state;$('marks').append(mark);
+ });
+ $('score').textContent=t('符合预期 '+pass+'/5，误拦 '+(5-pass)+' 项',pass+'/5 as expected · '+(5-pass)+' false blocks');
+ const current=cases[selected];
+ const item=edited?(hand?{...current,have:[...current.have,'sign']}:{...current,rows:[...current.rows,['archive',false,false]]}):current;
+ const result=run(item,broad),ok=result===current.expect;
+ $('index').textContent=(hand?'B':'A')+' / 0'+(selected+1);
+ $('scenario').textContent=edited?t('自定义输入','WHAT IF'):t('原始用例','ORIGINAL CASE');
+ $('question').textContent=t(...current.title);
+ $('inputs').replaceChildren();
+ let why;
+ if(hand){
+  line(t('任务要求','Task needs'),fields(item.need));
+  line(t('实际收到','Received'),fields(item.have));
+  const missing=item.need.filter(f=>!item.have.includes(f));
+  if(missing.length)why=t('缺少本次明确要求的'+fields(missing)+'。即使补了签字，也应退回。','Missing '+fields(missing)+'. A signature cannot replace a required field.');
+  else if(!result)why=t('本次要求都已满足。统一加上的客户签字挡住了这次交接。','Every required field is present. The extra signature rule holds up this handoff.');
+  else if(edited&&broad)why=t('补上签字后可以交接。原任务的必填项一直都齐全。','The signature cleared the extra requirement. The original fields were complete all along.');
+  else why=t('交接满足了这次任务列出的全部要求。','The handoff satisfies every requirement listed for this task.');
+ }else{
+  for(const [id,now,approved] of item.rows)line(fileName(id),(now?t('当前','current'):t('历史','archived'))+' · '+(approved?t('已确认','approved'):t('未确认','unapproved')));
+  const count=item.rows.filter(x=>x[1]&&x[2]).length;
+  if(count===0)why=t('旧资料已确认，新版还在等确认。没有一份同时满足两个条件。','The archived file has approval. The current draft does not. Neither qualifies.');
+  else if(count>1)why=t('两份资料都符合条件，需要负责人澄清哪一份生效。','Both files qualify. Ask the owner which one applies.');
+  else if(!result)why=t('只有一份资料，它已经是当前确认版。数量门槛让任务停了下来。','The only file is current and approved. A minimum file count blocks the task.');
+  else if(edited&&broad&&current.rows.length===1)why=t('多放一份过期文件，原本被拦的任务就能继续。有效证据并没有增加。','An obsolete file clears the count threshold without adding usable evidence.');
+  else why=t('恰好一份资料同时标记为当前和已确认，符合引用条件。','Exactly one file is both current and approved.');
+ }
+ $('result').className='decision '+(ok?'ok':'miss');
+ $('result').textContent=label(result);
+ const expected=document.createElement('span');expected.textContent=t('预期 · ','Expected · ')+label(item.expect);$('result').append(expected);
+ $('explain').textContent=why;
+ $('variation').textContent=edited?t('↶ 还原输入','↶ Restore input'):hand?t('＋ 补一份客户签字试试','＋ Add a client signature'):t('＋ 加一份过期资料试试','＋ Add an obsolete file');
+ $('sandbox').hidden=!edited;
+ caption('sandbox','只改动当前副本。上方统计仍使用原始用例。','This changes a copy. The score still uses the original inputs.');
+ caption('method','实验设计与局限','Method and limits');
+ caption('methodNote','资料实验都要求恰好一份当前且已确认的文件。宽泛规则还要求至少两份输入。交接实验都检查任务必填项，宽泛规则额外要求客户签字。每组五个合成用例，资料组第二、三项结构相同。检查的是规则是否符合预设答案，未测模型、团队效率或真实出错比例。','Both source policies need one current, approved file. The stricter one also needs two inputs. Both handoff policies check required fields. One always requires a client signature. Each group has five constructed cases. Source cases 2 and 3 share the same structure. This tests rules against preset answers. Model quality, team efficiency and real-world error rates remain unmeasured.');
+ caption('privacy','离线运行 / 不上传数据','OFFLINE / NO UPLOADS');
+}
+for(let i=0;i<5;i++){
+ const el=document.createElement('button');el.className='row';el.id='row'+i;
+ el.onclick=()=>{selected=i;edited=false;paint()};$('rows').append(el);
+}
+$('lang').onclick=()=>{en=!en;paint()};
+function switchStudy(next){if(hand!==next){hand=next;selected=next?0:1;edited=false;broad=true;paint()}}
+$('source').onclick=()=>switchStudy(false);
+$('handoff').onclick=()=>switchStudy(true);
+$('broad').onclick=()=>{broad=true;paint()};
+$('scoped').onclick=()=>{broad=false;paint()};
+$('variation').onclick=()=>{edited=!edited;paint()};
+paint();
+</script>
+</body>
+</html>

@@ -5,7 +5,7 @@
   </picture>
 </a>
 
-[**个人作品集 ↗**](https://portfolio.agentisfuture.com/) · [产品体验](#产品体验) · [English](https://github.com/WhiteSailLabs)
+[**个人作品集 ↗**](https://portfolio.agentisfuture.com/) · [数字员工研究](#数字员工研究) · [精选项目](#精选项目) · [English](https://github.com/WhiteSailLabs)
 
 我是 Levan Chen，一名 **AI Native Builder**。
 
@@ -41,66 +41,64 @@
 
 <!-- contributions:end -->
 
-## 产品体验
+## 数字员工研究
+
+**工作方法可以复用，上一次的授权也能带到下个任务吗？**
+
+在 OrgOS 的本地演示里，第二个任务沿用了第一个任务的证据核验方法。到了写文件这一步，它停下来，向负责人重新申请授权。
+
+[读审批回放](research/README.zh-CN.md) · [试试版本选择 ↗](https://portfolio.agentisfuture.com/version-study.html) · [下载交互实验 ↓](https://github.com/WhiteSailLabs/WhiteSailLabs/raw/refs/heads/main/research/orgos-lab.zip)
+
+## 精选项目
 
 <table>
   <tr>
-    <td width="33%" valign="top">
+    <td width="50%" valign="top">
+      <a href="https://github.com/WhiteSailLabs/agentcheck/releases/tag/v0.2.0"><img width="100%" src="https://raw.githubusercontent.com/WhiteSailLabs/agentcheck/main/assets/cover-zh.jpg" alt="AgentCheck"></a><br>
+      <strong>AgentCheck</strong><br>
+      <sub>停止输入后，谁还在写磁盘？用 15 秒区分 AI 编程工具和子进程的写入量。</sub><br><br>
+      <a href="https://github.com/WhiteSailLabs/agentcheck/releases/tag/v0.2.0">下载 ↗</a> · <a href="https://github.com/WhiteSailLabs/agentcheck">GitHub</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://whitesaillabs.github.io/whitesail-motion/"><img width="100%" src="https://raw.githubusercontent.com/WhiteSailLabs/whitesail-motion/main/docs/demo.gif" alt="WhiteSail Motion"></a><br>
+      <strong>WhiteSail Motion</strong><br>
+      <sub>放入一张截图或一段录屏，在浏览器里剪出 15 秒产品短片。素材留在本机。</sub><br><br>
+      <a href="https://whitesaillabs.github.io/whitesail-motion/">打开编辑器 ↗</a> · <a href="https://github.com/WhiteSailLabs/whitesail-motion">GitHub</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <a href="https://portfolio.agentisfuture.com/next-line/"><img width="100%" src="https://raw.githubusercontent.com/WhiteSailLabs/english-drama-showcase/main/cover.jpg" alt="下一句"></a><br>
       <strong>下一句</strong><br>
-      <sub>一部等你接话的英语短剧。</sub><br><br>
-      <a href="https://portfolio.agentisfuture.com/next-line/">试演 ↗</a><br><a href="https://github.com/WhiteSailLabs/english-drama-showcase">GitHub</a>
+      <sub>拿错了行李箱。你用英语接下一句，三次选择通向两种结局。</sub><br><br>
+      <a href="https://portfolio.agentisfuture.com/next-line/">试演 ↗</a> · <a href="https://github.com/WhiteSailLabs/english-drama-showcase">项目页</a>
     </td>
-    <td width="33%" valign="top">
+    <td width="50%" valign="top">
       <a href="https://tarot.agentisfuture.com/"><img width="100%" src="https://raw.githubusercontent.com/WhiteSailLabs/tarot-showcase/main/cover.jpg" alt="牌间"></a><br>
       <strong>牌间</strong><br>
-      <sub>三张牌，读一段关系。</sub><br><br>
-      <a href="https://tarot.agentisfuture.com/">抽牌 ↗</a><br><a href="https://github.com/WhiteSailLabs/tarot-showcase">GitHub</a>
-    </td>
-    <td width="33%" valign="top">
-      <a href="https://portfolio.agentisfuture.com/version-study.html"><img width="100%" src="https://raw.githubusercontent.com/WhiteSailLabs/orgos-showcase/main/cover.jpg" alt="OrgOS"></a><br>
-      <strong>OrgOS</strong><br>
-      <sub>计划变了，上次的批准还算数吗？</sub><br><br>
-      <a href="https://portfolio.agentisfuture.com/version-study.html">实验 ↗</a><br><a href="https://github.com/WhiteSailLabs/orgos-showcase">GitHub</a>
+      <sub>用手势抽三张牌，从自己、对方和关系走向三个角度看同一个问题。</sub><br><br>
+      <a href="https://tarot.agentisfuture.com/">抽牌 ↗</a> · <a href="https://github.com/WhiteSailLabs/tarot-showcase">项目页</a>
     </td>
   </tr>
 </table>
 
-## 工程案例
+## 工程复盘
 
-这些实验使用封闭测试集或合成数据。每篇都记录了测试方法与局限。
-
-| 实验 | 验证的问题 | 测试结果 |
-| --- | --- | --- |
-| [Knowledge Relay](case-studies/knowledge-relay.zh-CN.md) | 设备知识查找与安全拒答 | 封闭测试从 15/40 提升到 40/40 |
-| [Local Asset Navigator](case-studies/local-asset-navigator.zh-CN.md) | 本地资料检索与目录权限控制 | 调整索引边界后从 6/20 提升到 9/20 |
-| [Reconcile Agent](case-studies/reconcile-agent.zh-CN.md) | POS、结算记录的自动匹配与人工复核 | 569/600 判断正确，零笔错误自动匹配 |
-| [Packaging Preflight](case-studies/packaging-preflight.zh-CN.md) | 包装文案的规则检查与证据输出 | 结构化测试找到 7/7 个预埋问题 |
+- [**Reconcile Agent**](case-studies/reconcile-agent.zh-CN.md)　重复订单交给人复核，为什么评测反而扣分？
+- [**Knowledge Relay**](case-studies/knowledge-relay.zh-CN.md)　问的是咖啡机，怎么查到了主轴故障？
+- [**Local Asset Navigator**](case-studies/local-asset-navigator.zh-CN.md)　搜索器把自己的测试脚本排在了第一位。
+- [**Packaging Preflight**](case-studies/packaging-preflight.zh-CN.md)　包装上少了 25 克，程序能判断该改哪个数字吗？
 
 <details>
-<summary>更多项目与工具</summary>
+<summary>更多项目</summary>
 
-- **[resume-job-agent](https://github.com/WhiteSailLabs/resume-job-agent)** — 面向中国求职场景的本地优先 FDE 工作流，覆盖职位发现、JD 审核和基于证据的简历定制。
-- **[llm-obsidian-agent](https://github.com/WhiteSailLabs/llm-obsidian-agent)** — 将高价值对话转化为结构化、用户自主拥有知识的本地 LLM 工作空间。
-- **[daily-tech-research](https://github.com/WhiteSailLabs/daily-tech-research)** — 面向前沿技术与应用型 AI 系统的可重复研究流程。
-- **[shengbei-wish](https://github.com/WhiteSailLabs/shengbei-wish)** — 基于 React、Three.js 和手势输入的浏览器原生交互实验。
-- **[awesome-ai-agent-interview](https://github.com/WhiteSailLabs/awesome-ai-agent-interview)** — 用于理解 Agent 系统与准备工程面试的知识和资源。
-
-`Python` · `TypeScript` · `React` · `PyTorch` · `RAG` · `工具调用` · `多模态 AI` · `评估` · `本地优先部署`
+- [苏作创意台](https://github.com/WhiteSailLabs/suzuo-creative-workbench) · 从语音想法到可对比的三维概念稿
+- [LLM Obsidian Agent](https://github.com/WhiteSailLabs/llm-obsidian-agent) · 从对话中整理可长期使用的笔记
+- [Resume Job Agent](https://github.com/WhiteSailLabs/resume-job-agent) · 在本机比对职位要求与个人经历
+- [Daily Tech Research](https://github.com/WhiteSailLabs/daily-tech-research) · 技术调研工作流
+- [Shengbei Wish](https://github.com/WhiteSailLabs/shengbei-wish) · 手势驱动的三维交互
+- [AI Agent Interview](https://github.com/WhiteSailLabs/awesome-ai-agent-interview) · 智能体工程面试笔记
 
 </details>
 
-<details>
-<summary>我如何设计和评估智能体</summary>
-
-我从工作卡住的地方做起，先做出能跑的原型，再把失败案例写成测试，逐步明确哪些环节需要人来确认。
-
-1. 它解决了什么具体问题？
-2. 哪些事情程序做，哪些事情人来决定？
-3. 用什么数据测试，怎样才算做对？
-4. 用户是否需要为它增加很多额外工作？
-5. 项目结束后，别人能不能继续维护？
-
-</details>
-
-[个人作品集 ↗](https://portfolio.agentisfuture.com/) · [数字员工研究](https://portfolio.agentisfuture.com/research.html)
+[个人作品集 ↗](https://portfolio.agentisfuture.com/) · [研究方向 ↗](https://portfolio.agentisfuture.com/research.html)
