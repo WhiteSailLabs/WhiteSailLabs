@@ -47,7 +47,7 @@ I’m Levan Chen, an **AI Native Builder**.
 
 In a local OrgOS demo, a second job reused the first job’s evidence check. It still had to ask for approval before writing its own file.
 
-[Read the study](research/README.md) · [Try one experiment in Chinese ↗](https://portfolio.agentisfuture.com/version-study.html) · [Download the bilingual lab ↓](https://github.com/WhiteSailLabs/WhiteSailLabs/raw/refs/heads/main/research/orgos-lab.zip)
+[Study](research/README.md) · [Demo (中文) ↗](https://portfolio.agentisfuture.com/version-study.html) · [Offline lab ↓](https://github.com/WhiteSailLabs/WhiteSailLabs/raw/refs/heads/main/research/orgos-lab.zip)
 
 ## Selected projects
 
@@ -56,27 +56,27 @@ In a local OrgOS demo, a second job reused the first job’s evidence check. It 
     <td width="50%" valign="top">
       <a href="https://github.com/WhiteSailLabs/agentcheck/releases/tag/v0.2.0"><img width="100%" src="https://raw.githubusercontent.com/WhiteSailLabs/agentcheck/main/assets/cover-en.jpg" alt="AgentCheck"></a><br>
       <strong>AgentCheck</strong><br>
-      <sub>A 15-second macOS check that separates disk writes by coding agents from writes by their child processes.</sub><br><br>
-      <a href="https://github.com/WhiteSailLabs/agentcheck/releases/tag/v0.2.0">Download ↗</a> · <a href="https://github.com/WhiteSailLabs/agentcheck">GitHub</a>
+      <sub>See which coding agent or child process writes to disk on your Mac in 15 seconds.</sub><br><br>
+      <a href="https://github.com/WhiteSailLabs/agentcheck/releases/tag/v0.2.0">Release ↗</a> · <a href="https://github.com/WhiteSailLabs/agentcheck">Code</a>
     </td>
     <td width="50%" valign="top">
       <a href="https://whitesaillabs.github.io/whitesail-motion/"><img width="100%" src="https://raw.githubusercontent.com/WhiteSailLabs/whitesail-motion/main/docs/demo.gif" alt="WhiteSail Motion"></a><br>
       <strong>WhiteSail Motion</strong><br>
-      <sub>Turn a screenshot or recording into a 15-second product video. Export an MP4 locally in Chrome.</sub><br><br>
-      <a href="https://whitesaillabs.github.io/whitesail-motion/">Try in Chrome ↗</a> · <a href="https://github.com/WhiteSailLabs/whitesail-motion">GitHub</a>
+      <sub>Make a 15-second product video from a screenshot. Export an MP4 locally in Chrome.</sub><br><br>
+      <a href="https://whitesaillabs.github.io/whitesail-motion/">Try ↗</a> · <a href="https://github.com/WhiteSailLabs/whitesail-motion">Code</a>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <a href="https://portfolio.agentisfuture.com/next-line/"><img width="100%" src="https://raw.githubusercontent.com/WhiteSailLabs/english-drama-showcase/main/cover.jpg" alt="Your Next Line"></a><br>
       <strong>Your Next Line</strong><br>
-      <sub>You picked up the wrong suitcase. Three choices lead to two endings as you play the scene in English.</sub><br><br>
+      <sub>You took the wrong suitcase. Play the scene in English. Three choices, two endings.</sub><br><br>
       <a href="https://portfolio.agentisfuture.com/next-line/">Play ↗</a> · <a href="https://github.com/WhiteSailLabs/english-drama-showcase">Overview</a>
     </td>
     <td width="50%" valign="top">
       <a href="https://tarot.agentisfuture.com/"><img width="100%" src="https://raw.githubusercontent.com/WhiteSailLabs/tarot-showcase/main/cover.jpg" alt="Between Cards"></a><br>
       <strong>Between Cards</strong><br>
-      <sub>Draw three cards with a hand gesture. Explore your perspective, theirs and where the relationship might go.</sub><br><br>
+      <sub>Draw three cards by hand gesture. Explore one relationship from three angles.</sub><br><br>
       <a href="https://tarot.agentisfuture.com/">Draw ↗</a> · <a href="https://github.com/WhiteSailLabs/tarot-showcase">Overview</a>
     </td>
   </tr>

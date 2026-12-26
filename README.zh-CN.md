@@ -56,14 +56,14 @@
     <td width="50%" valign="top">
       <a href="https://github.com/WhiteSailLabs/agentcheck/releases/tag/v0.2.0"><img width="100%" src="https://raw.githubusercontent.com/WhiteSailLabs/agentcheck/main/assets/cover-zh.jpg" alt="AgentCheck"></a><br>
       <strong>AgentCheck</strong><br>
-      <sub>停止输入后，谁还在写磁盘？用 15 秒区分 AI 编程工具和子进程的写入量。</sub><br><br>
-      <a href="https://github.com/WhiteSailLabs/agentcheck/releases/tag/v0.2.0">下载 ↗</a> · <a href="https://github.com/WhiteSailLabs/agentcheck">GitHub</a>
+      <sub>停下打字，谁还在写磁盘？用 15 秒查看 Mac 上各编程助手和子进程的写入量。</sub><br><br>
+      <a href="https://github.com/WhiteSailLabs/agentcheck/releases/tag/v0.2.0">下载 ↗</a> · <a href="https://github.com/WhiteSailLabs/agentcheck">源码</a>
     </td>
     <td width="50%" valign="top">
       <a href="https://whitesaillabs.github.io/whitesail-motion/"><img width="100%" src="https://raw.githubusercontent.com/WhiteSailLabs/whitesail-motion/main/docs/demo.gif" alt="WhiteSail Motion"></a><br>
       <strong>WhiteSail Motion</strong><br>
       <sub>放入一张截图或一段录屏，在浏览器里剪出 15 秒产品短片。素材留在本机。</sub><br><br>
-      <a href="https://whitesaillabs.github.io/whitesail-motion/">打开编辑器 ↗</a> · <a href="https://github.com/WhiteSailLabs/whitesail-motion">GitHub</a>
+      <a href="https://whitesaillabs.github.io/whitesail-motion/">试用 ↗</a> · <a href="https://github.com/WhiteSailLabs/whitesail-motion">源码</a>
     </td>
   </tr>
   <tr>
