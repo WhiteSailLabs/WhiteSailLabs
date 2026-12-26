@@ -2,8 +2,8 @@
   "CherryHQ/cherry-studio#27638": {
     "project": "Cherry Studio",
     "stack": "TypeScript · Vitest",
-    "en": "Fixed an incorrect TypeScript return type for URLs stripped of a trailing `#` and added a type test.",
-    "zh": "修正移除 URL 末尾 `#` 后的返回类型，并补充类型测试。"
+    "en": "Corrected the TypeScript return type for a URL helper and added a Vitest type test.",
+    "zh": "修正去掉 URL 末尾 `#` 时的 TypeScript 返回类型，用 Vitest 补上类型测试。"
   },
   "taskdeskdev/taskdesk#2942": {
     "project": "Taskdesk",
@@ -44,13 +44,165 @@
   "mikutyan4/P-Accept#124": {
     "project": "P-Accept",
     "stack": "Python · JSONL",
-    "en": "Kept new evaluation results readable when resuming a checkpoint after an interrupted write.",
-    "zh": "修复评测记录写入中断后，续跑产生的新结果在重启时无法读取的问题。"
+    "en": "Fixed checkpoint recovery so an interrupted write no longer hides later evaluation results.",
+    "zh": "修复评测记录写入中断后，续跑的新结果在下次重启时读不到的问题。"
   },
   "walidboulanouar/freefall#32": {
     "project": "Freefall",
     "stack": "Python · SSE",
     "en": "Reassembled model replies when a streaming event splits one JSON object across multiple data lines.",
     "zh": "修复流式事件将一条 JSON 消息分成多行时，模型回复丢失的问题。"
+  },
+  "wuisabel-gif/MemWhale#946": {
+    "stack": "Rust · MCP",
+    "en": "Let agents read saved CI checks and reviews for the active repository offline via MCP.",
+    "zh": "让本地智能体通过 MCP 离线读取当前仓库已保存的持续集成和代码评审记录。"
+  },
+  "Siddhant-K-code/agent-trace#916": {
+    "en": "Compared tests by name to reveal regressions even when the total number passing stayed the same.",
+    "zh": "逐项对比智能体改动前后的测试结果，即使通过总数没变，也能发现新出现的失败。"
+  },
+  "zjshen14/agy-hq#58": {
+    "en": "Kept the Web UI rendering fixture within the freshness window for RFC-0042.",
+    "zh": "更新 RFC-0042 网页渲染测试样例，使测试数据保持在有效期内。"
+  },
+  "akshaysharma1088/dataranger#295": {
+    "en": "Added Telegram Bot API delivery for patrol alerts.",
+    "zh": "接入 Telegram Bot API，发送巡检告警。"
+  },
+  "tokensave-dev/tokensave-core#128": {
+    "en": "Distinguished a checkpoint source mismatch from a concurrent update.",
+    "zh": "区分检查点来源错误和并发更新导致的版本变化。"
+  },
+  "ansvisor/ansvisor#3673": {
+    "stack": "JavaScript",
+    "en": "Enabled offline checks of saved HTML through a CLI and JavaScript API.",
+    "zh": "支持通过命令行和 JavaScript 接口离线检查已保存的 HTML。"
+  },
+  "d-kavinraja/revora#135": {
+    "project": "Revora",
+    "en": "Added versioned review checklists and recorded which versions each review used.",
+    "zh": "为代码评审清单增加版本管理，记录每次评审使用的版本。"
+  },
+  "hpoenixf/fundlix#859": {
+    "en": "Clarified which deployment checks work offline and which require the workspace runtime.",
+    "zh": "在部署诊断中区分可离线执行的检查和需要工作区运行环境的检查。"
+  },
+  "ansvisor/ansvisor#3672": {
+    "en": "Compared saved signals with the previous page audit.",
+    "zh": "支持将已保存的检测结果与上次网页审计对比。"
+  },
+  "ansvisor/ansvisor#3671": {
+    "en": "Added a preview before applying bulk edits to prompts.",
+    "zh": "支持预览并批量替换提示词中的文本。"
+  },
+  "brekkylab/backlot#2095": {
+    "en": "Extended PR search to review text and comments on files visible to the reader.",
+    "zh": "将评审正文和有权查看的文件评论纳入 PR 搜索范围。"
+  },
+  "tokensave-dev/tokensave-core#121": {
+    "en": "Indexed local and anonymous Java classes inside initializers.",
+    "zh": "为 Java 初始化块内的局部类和匿名类建立索引。"
+  },
+  "brekkylab/backlot#2079": {
+    "en": "Matched issue searches against comments and joined words within one field.",
+    "zh": "让议题搜索覆盖评论，并支持在同一字段内组合匹配关键词。"
+  },
+  "ansvisor/ansvisor#3581": {
+    "en": "Added section length checks to website audits.",
+    "zh": "为网站审计增加段落长度检查。"
+  },
+  "d-kavinraja/revora#131": {
+    "en": "Added scoped cost budget controls to usage settings.",
+    "zh": "支持按不同范围配置费用预算。"
+  },
+  "wuisabel-gif/MemWhale#947": {
+    "en": "Added an offline dashboard view for a saved GitHub PR revision.",
+    "zh": "在仪表盘离线查看已导入的 GitHub PR 版本。"
+  },
+  "wuisabel-gif/MemWhale#945": {
+    "en": "Added an API to inspect saved PR snapshots by repository and revision.",
+    "zh": "支持通过接口按仓库和版本查看已导入的 PR 快照。"
+  },
+  "tokensave-dev/tokensave-core#115": {
+    "en": "Indexed Vue Options API members and local calls.",
+    "zh": "为 Vue Options API 的成员和本地调用建立索引。"
+  },
+  "wuisabel-gif/MemWhale#944": {
+    "en": "Made a saved GitHub PR snapshot available for offline handoff.",
+    "zh": "支持离线交接已导入的 GitHub PR 快照。"
+  },
+  "wuisabel-gif/MemWhale#943": {
+    "en": "Imported GitHub PR metadata and made CI evidence searchable.",
+    "zh": "导入 GitHub PR 元数据，支持检索持续集成记录。"
+  },
+  "amlyczz/dsh-agy-link#419": {
+    "en": "Routed web search and page retrieval through the native agy tools.",
+    "zh": "让 agy 通过原生工具执行网页检索和内容抓取。"
+  },
+  "wuisabel-gif/MemWhale#941": {
+    "en": "Added verified local checkpoints and a restore path.",
+    "zh": "支持创建、验证和恢复本地检查点。"
+  },
+  "wuisabel-gif/MemWhale#940": {
+    "en": "Recognized Brazilian Portuguese statements during knowledge import.",
+    "zh": "导入知识时识别巴西葡萄牙语陈述。"
+  },
+  "wuisabel-gif/MemWhale#939": {
+    "en": "Recognized French statements during knowledge import.",
+    "zh": "导入知识时识别法语陈述。"
+  },
+  "wuisabel-gif/MemWhale#938": {
+    "en": "Recognized Arabic statements during knowledge import.",
+    "zh": "导入知识时识别阿拉伯语陈述。"
+  },
+  "wuisabel-gif/MemWhale#926": {
+    "en": "Recognized German statements during knowledge import.",
+    "zh": "导入知识时识别德语陈述。"
+  },
+  "wuisabel-gif/MemWhale#934": {
+    "en": "Required confirmation of a time-limited preview before saving a memory.",
+    "zh": "写入记忆前，要求用户在预览有效期内确认。"
+  },
+  "wuisabel-gif/MemWhale#931": {
+    "en": "Selected and deduplicated project excerpts across agents.",
+    "zh": "支持跨智能体筛选项目摘录并去重。"
+  },
+  "wuisabel-gif/MemWhale#930": {
+    "en": "Added PowerShell completions for Claude integration options and SSH host aliases.",
+    "zh": "为 Claude 集成选项和 SSH 主机别名补充 PowerShell 自动补全。"
+  },
+  "wuisabel-gif/MemWhale#925": {
+    "en": "Added a preview and confirmation step before saving selected text to project memory.",
+    "zh": "允许用户先预览并确认选中的文字，再写入项目记忆。"
+  },
+  "wuisabel-gif/MemWhale#904": {
+    "en": "Added paginated project memory search results over MCP for Rho.",
+    "zh": "让 Rho 通过 MCP 分页浏览项目记忆的搜索结果。"
+  },
+  "wuisabel-gif/MemWhale#903": {
+    "en": "Announced pending memory searches to desktop screen readers.",
+    "zh": "桌面端通过无障碍状态区提示记忆检索正在进行。"
+  },
+  "wuisabel-gif/MemWhale#899": {
+    "en": "Added a status-only JSON format for installation and integration checks.",
+    "zh": "为安装与集成检查增加仅包含状态的 JSON 输出。"
+  },
+  "wuisabel-gif/MemWhale#900": {
+    "en": "Added a dry run to compare incoming imports against prior reviews.",
+    "zh": "允许在导入前对照历史评审记录预演本次导入。"
+  },
+  "wuisabel-gif/MemWhale#898": {
+    "en": "Added Markdown export for standup reports.",
+    "zh": "支持将站会报告导出为 Markdown。"
+  },
+  "wuisabel-gif/MemWhale#897": {
+    "en": "Applied project, source and local date filters before ranking desktop search results.",
+    "zh": "桌面搜索先按项目、来源和本地日期筛选，再排序。"
+  },
+  "dreamshiftdev/dreamshift#2942": {
+    "stack": "TypeScript · Node.js",
+    "en": "Prevented duplicate tasks when one server process imports a session concurrently. Failed imports remain retryable.",
+    "zh": "同一服务进程并发导入同一会话时只创建一个任务，失败后仍可重试。"
   }
 }
