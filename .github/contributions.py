@@ -95,19 +95,10 @@ def render(pulls, notes, lang):
         header = "| Project | Merged contribution |" if english else "| 项目 | 已合并的贡献 |"
         return "\n".join([header, "| --- | --- |", *rows])
 
-    total = len(pulls)
     if english:
-        summary = f"[**{total} merged PRs**]({SEARCH}) across **{len(groups)} external repositories**"
+        summary = f"**{len(groups)} open-source projects** · [**{len(pulls)} merged PRs ↗**]({SEARCH})"
     else:
-        summary = f"**{len(groups)} 个外部开源项目** 合并了我的 [**{total} 个 PR**]({SEARCH})"
-    # Recurring collaboration, counted from the same verified set as the total.
-    name = "wuisabel-gif/MemWhale"
-    if len(groups.get(name, [])) > 1:
-        count = len(groups[name])
-        url = f"https://github.com/{name}/pulls?q=is%3Apr+is%3Amerged+author%3AWhiteSailLabs"
-        summary += (f", including [**{count} in MemWhale**]({url})" if english
-                    else f"，其中 [**MemWhale 合并了 {count} 个**]({url})")
-    summary += "." if english else "。"
+        summary = f"**{len(groups)} 个开源项目** · [**{len(pulls)} 个已合并 PR ↗**]({SEARCH})"
 
     sections = [summary, table([row(k) for k in selected])]
     # Each merge is linked once. Groups with the latest work come first.
@@ -116,8 +107,8 @@ def render(pulls, notes, lang):
         remaining = [k for k in keys if k not in selected]
         other.extend(row(key, i == 0) for i, key in enumerate(remaining))
     if other:
-        title = (f"{len(other)} more merged PRs, grouped by project" if english
-                 else f"按项目查看其余 {len(other)} 个已合并 PR")
+        title = (f"View {len(other)} more contributions" if english
+                 else f"查看其余 {len(other)} 条贡献")
         sections.extend([f"<details>\n<summary>{title}</summary>", table(other), "</details>"])
     return "\n\n".join(sections)
 

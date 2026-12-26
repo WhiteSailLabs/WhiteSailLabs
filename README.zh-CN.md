@@ -7,23 +7,25 @@
 
 [**个人作品集 ↗**](https://portfolio.agentisfuture.com/) · [产品体验](#产品体验) · [English](https://github.com/WhiteSailLabs)
 
-我是 Levan Chen。我用互动短剧帮人练口语，也研究数字员工什么时候该停下来，请人做决定。
+我是 Levan Chen，一名 **AI Native Builder**。
+
+在[《下一句》](https://portfolio.agentisfuture.com/next-line/)里，你用英语决定故事的走向。在 [OrgOS](https://portfolio.agentisfuture.com/research.html) 里，我研究团队可以把哪些决定交给 AI。
 
 ## 开源贡献
 
 <!-- contributions:start -->
 
-**16 个外部开源项目** 合并了我的 [**43 个 PR**](https://github.com/search?q=author%3AWhiteSailLabs+is%3Apr+is%3Amerged+is%3Apublic+-user%3AWhiteSailLabs&type=pullrequests)，其中 [**MemWhale 合并了 20 个**](https://github.com/wuisabel-gif/MemWhale/pulls?q=is%3Apr+is%3Amerged+author%3AWhiteSailLabs)。
+**16 个开源项目** · [**43 个已合并 PR ↗**](https://github.com/search?q=author%3AWhiteSailLabs+is%3Apr+is%3Amerged+is%3Apublic+-user%3AWhiteSailLabs&type=pullrequests)
 
 | 项目 | 已合并的贡献 |
 | --- | --- |
-| [**Cherry Studio**](https://github.com/CherryHQ/cherry-studio)<br>★ 54,822 | 修正去掉 URL 末尾 `#` 时的 TypeScript 返回类型，用 Vitest 补上类型测试。 [#27638](https://github.com/CherryHQ/cherry-studio/pull/27638) |
+| [**Cherry Studio**](https://github.com/CherryHQ/cherry-studio)<br>★ 54,823 | 修正去掉 URL 末尾 `#` 时的 TypeScript 返回类型，用 Vitest 补上类型测试。 [#27638](https://github.com/CherryHQ/cherry-studio/pull/27638) |
 | [**MemWhale**](https://github.com/wuisabel-gif/MemWhale)<br>★ 238 | 让本地智能体通过 MCP 离线读取当前仓库已保存的持续集成和代码评审记录。 [#946](https://github.com/wuisabel-gif/MemWhale/pull/946) |
 | [**agent-trace**](https://github.com/Siddhant-K-code/agent-trace)<br>★ 312 | 逐项对比智能体改动前后的测试结果，即使通过总数没变，也能发现新出现的失败。 [#916](https://github.com/Siddhant-K-code/agent-trace/pull/916) |
 | [**P-Accept**](https://github.com/mikutyan4/P-Accept)<br>★ 1,730 | 修复评测记录写入中断后，续跑的新结果在下次重启时读不到的问题。 [#124](https://github.com/mikutyan4/P-Accept/pull/124) |
 
 <details>
-<summary>按项目查看其余 39 个已合并 PR</summary>
+<summary>查看其余 39 条贡献</summary>
 
 | 项目 | 已合并的贡献 |
 | --- | --- |
@@ -78,19 +80,19 @@
     <td width="33%" valign="top">
       <a href="https://portfolio.agentisfuture.com/next-line/"><img width="100%" src="https://raw.githubusercontent.com/WhiteSailLabs/english-drama-showcase/main/cover.jpg" alt="下一句"></a><br>
       <strong>下一句</strong><br>
-      <sub>选台词、练口语，用英语演一段短剧。</sub><br><br>
+      <sub>一部等你接话的英语短剧。</sub><br><br>
       <a href="https://portfolio.agentisfuture.com/next-line/">试演 ↗</a><br><a href="https://github.com/WhiteSailLabs/english-drama-showcase">GitHub</a>
     </td>
     <td width="33%" valign="top">
       <a href="https://tarot.agentisfuture.com/"><img width="100%" src="https://raw.githubusercontent.com/WhiteSailLabs/tarot-showcase/main/cover.jpg" alt="牌间"></a><br>
       <strong>牌间</strong><br>
-      <sub>用手势抽三张牌，换个角度看关系。</sub><br><br>
+      <sub>三张牌，读一段关系。</sub><br><br>
       <a href="https://tarot.agentisfuture.com/">抽牌 ↗</a><br><a href="https://github.com/WhiteSailLabs/tarot-showcase">GitHub</a>
     </td>
     <td width="33%" valign="top">
       <a href="https://portfolio.agentisfuture.com/version-study.html"><img width="100%" src="https://raw.githubusercontent.com/WhiteSailLabs/orgos-showcase/main/cover.jpg" alt="OrgOS"></a><br>
       <strong>OrgOS</strong><br>
-      <sub>切换规则，测试数字员工的判断。</sub><br><br>
+      <sub>计划变了，上次的批准还算数吗？</sub><br><br>
       <a href="https://portfolio.agentisfuture.com/version-study.html">实验 ↗</a><br><a href="https://github.com/WhiteSailLabs/orgos-showcase">GitHub</a>
     </td>
   </tr>
@@ -98,7 +100,7 @@
 
 ## 工程案例
 
-以下结果来自封闭测试集或合成数据。每篇记录都说明了实验条件、结果和局限。
+这些实验使用封闭测试集或合成数据。每篇都记录了测试方法与局限。
 
 | 实验 | 验证的问题 | 测试结果 |
 | --- | --- | --- |
@@ -123,7 +125,7 @@
 <details>
 <summary>我如何设计和评估智能体</summary>
 
-我先观察一个任务在哪一步卡住，再把最小可用流程做出来。失败案例会变成测试，涉及判断和责任的步骤保留人工确认。
+我从工作卡住的地方做起，先做出能跑的原型，再把失败案例写成测试，逐步明确哪些环节需要人来确认。
 
 1. 它解决了什么具体问题？
 2. 哪些事情程序做，哪些事情人来决定？

@@ -7,23 +7,25 @@
 
 [**Portfolio ↗**](https://portfolio.agentisfuture.com/) · [Products](#products) · [简体中文](https://github.com/WhiteSailLabs/WhiteSailLabs/blob/main/README.zh-CN.md)
 
-I’m Levan Chen. I build interactive stories for language learners and tools for reviewing AI agents’ work.
+I’m Levan Chen, an **AI Native Builder**.
 
-## Open Source Contributions
+In [Your Next Line](https://portfolio.agentisfuture.com/next-line/), you shape the story as you practice English. With [OrgOS](https://portfolio.agentisfuture.com/research.html), I explore which decisions teams can delegate to AI.
+
+## Open source
 
 <!-- contributions:start -->
 
-[**43 merged PRs**](https://github.com/search?q=author%3AWhiteSailLabs+is%3Apr+is%3Amerged+is%3Apublic+-user%3AWhiteSailLabs&type=pullrequests) across **16 external repositories**, including [**20 in MemWhale**](https://github.com/wuisabel-gif/MemWhale/pulls?q=is%3Apr+is%3Amerged+author%3AWhiteSailLabs).
+**16 open-source projects** · [**43 merged PRs ↗**](https://github.com/search?q=author%3AWhiteSailLabs+is%3Apr+is%3Amerged+is%3Apublic+-user%3AWhiteSailLabs&type=pullrequests)
 
 | Project | Merged contribution |
 | --- | --- |
-| [**Cherry Studio**](https://github.com/CherryHQ/cherry-studio)<br>★ 54,822 | Fixed a URL helper’s TypeScript return type and added a Vitest type test. [#27638](https://github.com/CherryHQ/cherry-studio/pull/27638) |
+| [**Cherry Studio**](https://github.com/CherryHQ/cherry-studio)<br>★ 54,823 | Fixed a URL helper’s TypeScript return type and added a Vitest type test. [#27638](https://github.com/CherryHQ/cherry-studio/pull/27638) |
 | [**MemWhale**](https://github.com/wuisabel-gif/MemWhale)<br>★ 238 | Gave local agents offline access to CI checks and code reviews via MCP. [#946](https://github.com/wuisabel-gif/MemWhale/pull/946) |
 | [**agent-trace**](https://github.com/Siddhant-K-code/agent-trace)<br>★ 312 | Caught regressions by comparing individual tests, even when pass counts matched. [#916](https://github.com/Siddhant-K-code/agent-trace/pull/916) |
 | [**P-Accept**](https://github.com/mikutyan4/P-Accept)<br>★ 1,730 | Preserved evaluation results when resuming after an interrupted write. [#124](https://github.com/mikutyan4/P-Accept/pull/124) |
 
 <details>
-<summary>39 more merged PRs, grouped by project</summary>
+<summary>View 39 more contributions</summary>
 
 | Project | Merged contribution |
 | --- | --- |
@@ -78,19 +80,19 @@ I’m Levan Chen. I build interactive stories for language learners and tools fo
     <td width="33%" valign="top">
       <a href="https://portfolio.agentisfuture.com/next-line/"><img width="100%" src="https://raw.githubusercontent.com/WhiteSailLabs/english-drama-showcase/main/cover.jpg" alt="Your Next Line"></a><br>
       <strong>Your Next Line</strong><br>
-      <sub>Practice English in a short drama.</sub><br><br>
+      <sub>A drama that waits for your reply.</sub><br><br>
       <a href="https://portfolio.agentisfuture.com/next-line/">Play ↗</a><br><a href="https://github.com/WhiteSailLabs/english-drama-showcase">GitHub</a>
     </td>
     <td width="33%" valign="top">
       <a href="https://tarot.agentisfuture.com/"><img width="100%" src="https://raw.githubusercontent.com/WhiteSailLabs/tarot-showcase/main/cover.jpg" alt="Between Cards"></a><br>
       <strong>Between Cards</strong><br>
-      <sub>Explore a question with three cards.</sub><br><br>
+      <sub>One relationship, seen through three cards.</sub><br><br>
       <a href="https://tarot.agentisfuture.com/">Draw ↗</a><br><a href="https://github.com/WhiteSailLabs/tarot-showcase">GitHub</a>
     </td>
     <td width="33%" valign="top">
       <a href="https://portfolio.agentisfuture.com/version-study.html"><img width="100%" src="https://raw.githubusercontent.com/WhiteSailLabs/orgos-showcase/main/cover.jpg" alt="OrgOS"></a><br>
       <strong>OrgOS</strong><br>
-      <sub>Test when agents should pause.</sub><br><br>
+      <sub>If the plan changes, does approval still hold?</sub><br><br>
       <a href="https://portfolio.agentisfuture.com/version-study.html">Run ↗</a><br><a href="https://github.com/WhiteSailLabs/orgos-showcase">GitHub</a>
     </td>
   </tr>
@@ -98,7 +100,7 @@ I’m Levan Chen. I build interactive stories for language learners and tools fo
 
 ## Case studies
 
-These experiments use closed test sets or synthetic data. Each write-up covers the setup, results and limits.
+I tested each system on a closed test set or synthetic data. Each study documents the method and its limits.
 
 | Experiment | What I tested | Result |
 | --- | --- | --- |
@@ -123,7 +125,7 @@ These experiments use closed test sets or synthetic data. Each write-up covers t
 <details>
 <summary>How I build and evaluate agents</summary>
 
-I start by watching where a task gets stuck. Then I build one working path, turn failure cases into tests, and decide where a person needs to step in.
+I start where the work stalls. I build a working prototype, turn failures into tests, and decide which steps need human approval.
 
 1. Which task is too slow or expensive to do today?
 2. What can be automated, and when should the agent ask for help?
