@@ -13,7 +13,7 @@
 
 <!-- contributions:start -->
 
-[**Cherry Studio**](https://github.com/CherryHQ/cherry-studio) · [**MemWhale**](https://github.com/wuisabel-gif/MemWhale) · [**agent-trace**](https://github.com/Siddhant-K-code/agent-trace) · [**P-Accept**](https://github.com/mikutyan4/P-Accept)
+[**Cherry Studio**](https://github.com/CherryHQ/cherry-studio) · [**MemWhale**](https://github.com/wuisabel-gif/MemWhale)  [**agent‑trace**](https://github.com/Siddhant-K-code/agent-trace) · [**P‑Accept**](https://github.com/mikutyan4/P-Accept)
 
 <details>
 <summary>全部 16 个项目</summary>

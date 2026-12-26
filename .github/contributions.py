@@ -71,15 +71,20 @@ def render(pulls, notes, lang):
     # for the author's full activity, without republishing individual changes.
     order = [name for name in FEATURED if name in groups]
 
-    def project(name):
+    def project(name, *, compact=False):
         label = next((notes[k]["project"] for k in groups[name]
                       if notes.get(k, {}).get("project")), name.split("/")[1])
         label = literal(label).replace(" ", "\u00a0")
+        if compact:
+            label = label.replace("-", "\u2011")
         return f"[**{label}**](https://github.com/{name})"
 
     order.extend(sorted(set(groups).difference(order),
                         key=lambda name: (name.split("/")[1].casefold(), name.casefold())))
-    highlights = " · ".join(project(name) for name in order[:len(FEATURED)])
+    # Let narrow screens wrap between pairs, not within a project name.
+    featured = [project(name, compact=True) for name in order[:len(FEATURED)]]
+    highlights = " \u2002".join("\u00a0·\u00a0".join(featured[i:i+2])
+                               for i in range(0, len(featured), 2))
     if english:
         title = f"Contributions across {len(order)} projects"
         header = "| Project | Stars | Activity |"
