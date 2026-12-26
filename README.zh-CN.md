@@ -16,26 +16,28 @@
 [**Cherry Studio**](https://github.com/CherryHQ/cherry-studio) · [**MemWhale**](https://github.com/wuisabel-gif/MemWhale)  [**agent‑trace**](https://github.com/Siddhant-K-code/agent-trace) · [**P‑Accept**](https://github.com/mikutyan4/P-Accept)
 
 <details>
-<summary>全部 16 个项目</summary>
+<summary>全部 18 个项目</summary>
 
 | 项目 | Stars | 贡献记录 |
 | --- | ---: | --- |
-| [**Cherry Studio**](https://github.com/CherryHQ/cherry-studio) | ★ 54,823 | [查看 ↗](https://github.com/CherryHQ/cherry-studio/pulls?q=is%3Apr+author%3AWhiteSailLabs) |
+| [**Cherry Studio**](https://github.com/CherryHQ/cherry-studio) | ★ 54,827 | [查看 ↗](https://github.com/CherryHQ/cherry-studio/pulls?q=is%3Apr+author%3AWhiteSailLabs) |
 | [**MemWhale**](https://github.com/wuisabel-gif/MemWhale) | ★ 238 | [查看 ↗](https://github.com/wuisabel-gif/MemWhale/pulls?q=is%3Apr+author%3AWhiteSailLabs) |
 | [**agent-trace**](https://github.com/Siddhant-K-code/agent-trace) | ★ 312 | [查看 ↗](https://github.com/Siddhant-K-code/agent-trace/pulls?q=is%3Apr+author%3AWhiteSailLabs) |
-| [**P-Accept**](https://github.com/mikutyan4/P-Accept) | ★ 1,730 | [查看 ↗](https://github.com/mikutyan4/P-Accept/pulls?q=is%3Apr+author%3AWhiteSailLabs) |
-| [**agy-hq**](https://github.com/zjshen14/agy-hq) | ★ 74 | [查看 ↗](https://github.com/zjshen14/agy-hq/pulls?q=is%3Apr+author%3AWhiteSailLabs) |
-| [**ansvisor**](https://github.com/ansvisor/ansvisor) | ★ 285 | [查看 ↗](https://github.com/ansvisor/ansvisor/pulls?q=is%3Apr+author%3AWhiteSailLabs) |
+| [**P-Accept**](https://github.com/mikutyan4/P-Accept) | ★ 1,743 | [查看 ↗](https://github.com/mikutyan4/P-Accept/pulls?q=is%3Apr+author%3AWhiteSailLabs) |
+| [**agy-hq**](https://github.com/zjshen14/agy-hq) | ★ 75 | [查看 ↗](https://github.com/zjshen14/agy-hq/pulls?q=is%3Apr+author%3AWhiteSailLabs) |
+| [**ansvisor**](https://github.com/ansvisor/ansvisor) | ★ 286 | [查看 ↗](https://github.com/ansvisor/ansvisor/pulls?q=is%3Apr+author%3AWhiteSailLabs) |
 | [**backlot**](https://github.com/brekkylab/backlot) | ★ 235 | [查看 ↗](https://github.com/brekkylab/backlot/pulls?q=is%3Apr+author%3AWhiteSailLabs) |
 | [**dataranger**](https://github.com/akshaysharma1088/dataranger) | ★ 69 | [查看 ↗](https://github.com/akshaysharma1088/dataranger/pulls?q=is%3Apr+author%3AWhiteSailLabs) |
-| [**dreamshift**](https://github.com/dreamshiftdev/dreamshift) | ★ 456 | [查看 ↗](https://github.com/dreamshiftdev/dreamshift/pulls?q=is%3Apr+author%3AWhiteSailLabs) |
-| [**dsh-agy-link**](https://github.com/amlyczz/dsh-agy-link) | ★ 361 | [查看 ↗](https://github.com/amlyczz/dsh-agy-link/pulls?q=is%3Apr+author%3AWhiteSailLabs) |
+| [**dreamshift**](https://github.com/dreamshiftdev/dreamshift) | ★ 466 | [查看 ↗](https://github.com/dreamshiftdev/dreamshift/pulls?q=is%3Apr+author%3AWhiteSailLabs) |
+| [**dsh-agy-link**](https://github.com/amlyczz/dsh-agy-link) | ★ 362 | [查看 ↗](https://github.com/amlyczz/dsh-agy-link/pulls?q=is%3Apr+author%3AWhiteSailLabs) |
 | [**Fresher**](https://github.com/AlexSergey/fresher) | ★ 539 | [查看 ↗](https://github.com/AlexSergey/fresher/pulls?q=is%3Apr+author%3AWhiteSailLabs) |
 | [**fundlix**](https://github.com/hpoenixf/fundlix) | ★ 59 | [查看 ↗](https://github.com/hpoenixf/fundlix/pulls?q=is%3Apr+author%3AWhiteSailLabs) |
 | [**HawDB**](https://github.com/nowledge-co/hawdb) | ★ 253 | [查看 ↗](https://github.com/nowledge-co/hawdb/pulls?q=is%3Apr+author%3AWhiteSailLabs) |
-| [**hi-harness**](https://github.com/hi-harness/hi-harness) | ★ 696 | [查看 ↗](https://github.com/hi-harness/hi-harness/pulls?q=is%3Apr+author%3AWhiteSailLabs) |
+| [**hi-harness**](https://github.com/hi-harness/hi-harness) | ★ 697 | [查看 ↗](https://github.com/hi-harness/hi-harness/pulls?q=is%3Apr+author%3AWhiteSailLabs) |
+| [**localdive**](https://github.com/EschatiaLabs/localdive) | ★ 680 | [查看 ↗](https://github.com/EschatiaLabs/localdive/pulls?q=is%3Apr+author%3AWhiteSailLabs) |
 | [**Revora**](https://github.com/d-kavinraja/revora) | ★ 141 | [查看 ↗](https://github.com/d-kavinraja/revora/pulls?q=is%3Apr+author%3AWhiteSailLabs) |
 | [**tokensave-core**](https://github.com/tokensave-dev/tokensave-core) | ★ 1 | [查看 ↗](https://github.com/tokensave-dev/tokensave-core/pulls?q=is%3Apr+author%3AWhiteSailLabs) |
+| [**Xenon**](https://github.com/xianyu-sheng/Xenon) | ★ 71 | [查看 ↗](https://github.com/xianyu-sheng/Xenon/pulls?q=is%3Apr+author%3AWhiteSailLabs) |
 
 </details>
 
