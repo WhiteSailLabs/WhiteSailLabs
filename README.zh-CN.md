@@ -5,7 +5,7 @@
   </picture>
 </a>
 
-[**个人作品集 ↗**](https://portfolio.agentisfuture.com/) · [数字员工研究](#数字员工研究) · [精选项目](#精选项目) · [English](https://github.com/WhiteSailLabs)
+[**作品集 ↗**](https://portfolio.agentisfuture.com/) · [研究](#数字员工研究) · [项目](#精选项目) · [English](https://github.com/WhiteSailLabs)
 
 我是 Levan Chen，一名 **AI Native Builder**。
 
@@ -47,7 +47,7 @@
 
 在 OrgOS 的本地演示里，第二个任务沿用了第一个任务的证据核验方法。到了写文件这一步，它停下来，向负责人重新申请授权。
 
-[读审批回放](research/README.zh-CN.md) · [试试版本选择 ↗](https://portfolio.agentisfuture.com/version-study.html) · [下载交互实验 ↓](https://github.com/WhiteSailLabs/WhiteSailLabs/raw/refs/heads/main/research/orgos-lab.zip)
+[审批回放](research/README.zh-CN.md) · [在线实验 ↗](https://portfolio.agentisfuture.com/version-study.html) · [离线实验 ↓](https://github.com/WhiteSailLabs/WhiteSailLabs/raw/refs/heads/main/research/orgos-lab.zip)
 
 ## 精选项目
 
