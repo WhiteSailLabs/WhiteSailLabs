@@ -10,14 +10,13 @@ from datetime import datetime, timezone
 ROOT = Path(__file__).resolve().parent.parent
 START, END = "<!-- contributions:start -->", "<!-- contributions:end -->"
 PAGES = {"en": "README.md", "zh": "README.zh-CN.md"}
-# Editorial picks stay in view while new work is added to the archive.
+# Keep the featured projects independent of individual pull requests.
 FEATURED = (
-    "CherryHQ/cherry-studio#27638",
-    "wuisabel-gif/MemWhale#946",
-    "Siddhant-K-code/agent-trace#916",
-    "mikutyan4/P-Accept#124",
+    "CherryHQ/cherry-studio",
+    "wuisabel-gif/MemWhale",
+    "Siddhant-K-code/agent-trace",
+    "mikutyan4/P-Accept",
 )
-SEARCH = "https://github.com/search?q=author%3AWhiteSailLabs+is%3Apr+is%3Amerged+is%3Apublic+-user%3AWhiteSailLabs&type=pullrequests"
 QUERY = """
 query($endCursor: String) {
   search(type: ISSUE, first: 100, after: $endCursor,
@@ -26,8 +25,8 @@ query($endCursor: String) {
     pageInfo { hasNextPage endCursor }
     nodes {
       ... on PullRequest {
-        number title mergedAt author { login }
-        repository { nameWithOwner visibility stargazerCount primaryLanguage { name } }
+        number mergedAt author { login }
+        repository { nameWithOwner visibility stargazerCount }
       }
     }
   }
@@ -57,7 +56,7 @@ def fetch():
 
 
 def literal(text):
-    """Keep an upstream PR title from adding links, images or table cells."""
+    """Escape Markdown in a project name."""
     return re.sub(r"([\\`*_{}\[\]()<>!|&~@])", r"\\\1", " ".join(text.split()))
 
 
@@ -68,49 +67,35 @@ def render(pulls, notes, lang):
         name = pulls[key]["repository"]["nameWithOwner"]
         groups.setdefault(name, []).append(key)
 
-    selected = [key for key in FEATURED if key in pulls]
-    # Fill gaps if an upstream repository is renamed or withdrawn.
-    used = {pulls[key]["repository"]["nameWithOwner"] for key in selected}
-    for name, keys in groups.items():
-        if len(selected) >= len(FEATURED):
-            break
-        if name not in used:
-            selected.append(keys[0])
+    # Only project names appear on the profile. The directory links to GitHub
+    # for the author's full activity, without republishing individual changes.
+    order = [name for name in FEATURED if name in groups]
 
-    def project(repo):
-        name = repo["nameWithOwner"]
-        key = next((k for k in groups[name] if notes.get(k, {}).get("project")), None)
-        label = notes.get(key, {}).get("project", literal(name.split("/")[1]))
-        label = label.replace(' ', '\u00a0')
-        return f"[**{label}**](https://github.com/{name})<br>★ {repo['stargazerCount']:,}"
+    def project(name):
+        label = next((notes[k]["project"] for k in groups[name]
+                      if notes.get(k, {}).get("project")), name.split("/")[1])
+        label = literal(label).replace(" ", "\u00a0")
+        return f"[**{label}**](https://github.com/{name})"
 
-    def row(key, first=True):
-        pr = pulls[key]
-        repo = pr["repository"]
-        summary = notes.get(key, {}).get(lang) or literal(pr["title"])
-        url = f"https://github.com/{repo['nameWithOwner']}/pull/{pr['number']}"
-        return f"| {project(repo) if first else ''} | {summary} [#{pr['number']}]({url}) |"
-
-    def table(rows):
-        header = "| Project | Merged contribution |" if english else "| 项目 | 已合并的贡献 |"
-        return "\n".join([header, "| --- | --- |", *rows])
-
+    order.extend(sorted(set(groups).difference(order),
+                        key=lambda name: (name.split("/")[1].casefold(), name.casefold())))
+    highlights = " · ".join(project(name) for name in order[:len(FEATURED)])
     if english:
-        summary = f"**{len(groups)} open-source projects** · [**{len(pulls)} merged PRs ↗**]({SEARCH})"
+        title = f"Contributions across {len(order)} projects"
+        header = "| Project | Stars | Activity |"
+        link = "View ↗"
     else:
-        summary = f"**{len(groups)} 个开源项目** · [**{len(pulls)} 个已合并 PR ↗**]({SEARCH})"
+        title = f"全部 {len(order)} 个项目"
+        header = "| 项目 | Stars | 贡献记录 |"
+        link = "查看 ↗"
 
-    sections = [summary, table([row(k) for k in selected])]
-    # Each merge is linked once. Groups with the latest work come first.
-    other = []
-    for keys in groups.values():
-        remaining = [k for k in keys if k not in selected]
-        other.extend(row(key, i == 0) for i, key in enumerate(remaining))
-    if other:
-        title = (f"View {len(other)} more contributions" if english
-                 else f"查看其余 {len(other)} 条贡献")
-        sections.extend([f"<details>\n<summary>{title}</summary>", table(other), "</details>"])
-    return "\n\n".join(sections)
+    rows = [header, "| --- | ---: | --- |"]
+    for name in order:
+        stars = pulls[groups[name][0]]["repository"]["stargazerCount"]
+        url = f"https://github.com/{name}/pulls?q=is%3Apr+author%3AWhiteSailLabs"
+        rows.append(f"| {project(name)} | ★ {stars:,} | [{link}]({url}) |")
+    return "\n\n".join([highlights, f"<details>\n<summary>{title}</summary>",
+                        "\n".join(rows), "</details>"])
 
 
 def update(pulls, refresh_stars):
@@ -126,9 +111,9 @@ def update(pulls, refresh_stars):
         new = "\n\n" + render(pulls, notes, lang) + "\n\n"
         edits[path] = (before + START, current, new, END + after)
 
-    # Batch star-only changes weekly. A new merge refreshes both pages immediately.
+    # Batch star-only changes weekly. A new project refreshes both pages immediately.
     def without_stars(block):
-        return re.sub(r"<br>★ [0-9,]+", "", block)
+        return re.sub(r"★ [0-9,]+", "", block)
 
     if refresh_stars or any(without_stars(old) != without_stars(new)
                             for _, old, new, _ in edits.values()):
