@@ -2,7 +2,7 @@
   "CherryHQ/cherry-studio#27638": {
     "project": "Cherry Studio",
     "stack": "TypeScript · Vitest",
-    "en": "Corrected the TypeScript return type for a URL helper and added a Vitest type test.",
+    "en": "Fixed a URL helper’s TypeScript return type and added a Vitest type test.",
     "zh": "修正去掉 URL 末尾 `#` 时的 TypeScript 返回类型，用 Vitest 补上类型测试。"
   },
   "taskdeskdev/taskdesk#2942": {
@@ -44,7 +44,7 @@
   "mikutyan4/P-Accept#124": {
     "project": "P-Accept",
     "stack": "Python · JSONL",
-    "en": "Fixed checkpoint recovery so an interrupted write no longer hides later evaluation results.",
+    "en": "Preserved evaluation results when resuming after an interrupted write.",
     "zh": "修复评测记录写入中断后，续跑的新结果在下次重启时读不到的问题。"
   },
   "walidboulanouar/freefall#32": {
@@ -55,11 +55,11 @@
   },
   "wuisabel-gif/MemWhale#946": {
     "stack": "Rust · MCP",
-    "en": "Let agents read saved CI checks and reviews for the active repository offline via MCP.",
+    "en": "Gave local agents offline access to CI checks and code reviews via MCP.",
     "zh": "让本地智能体通过 MCP 离线读取当前仓库已保存的持续集成和代码评审记录。"
   },
   "Siddhant-K-code/agent-trace#916": {
-    "en": "Compared tests by name to reveal regressions even when the total number passing stayed the same.",
+    "en": "Caught regressions by comparing individual tests, even when pass counts matched.",
     "zh": "逐项对比智能体改动前后的测试结果，即使通过总数没变，也能发现新出现的失败。"
   },
   "zjshen14/agy-hq#58": {

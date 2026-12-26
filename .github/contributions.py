@@ -81,6 +81,7 @@ def render(pulls, notes, lang):
         name = repo["nameWithOwner"]
         key = next((k for k in groups[name] if notes.get(k, {}).get("project")), None)
         label = notes.get(key, {}).get("project", literal(name.split("/")[1]))
+        label = label.replace(' ', '\u00a0')
         return f"[**{label}**](https://github.com/{name})<br>★ {repo['stargazerCount']:,}"
 
     def row(key, first=True):
@@ -88,24 +89,24 @@ def render(pulls, notes, lang):
         repo = pr["repository"]
         summary = notes.get(key, {}).get(lang) or literal(pr["title"])
         url = f"https://github.com/{repo['nameWithOwner']}/pull/{pr['number']}"
-        return f"| {project(repo) if first else ''} | {summary} | [#{pr['number']}]({url}) |"
+        return f"| {project(repo) if first else ''} | {summary} [#{pr['number']}]({url}) |"
 
     def table(rows):
-        header = "| Project | My contribution | PR |" if english else "| 项目 | 我做了什么 | PR |"
-        return "\n".join([header, "| --- | --- | --- |", *rows])
+        header = "| Project | Merged contribution |" if english else "| 项目 | 已合并的贡献 |"
+        return "\n".join([header, "| --- | --- |", *rows])
 
     total = len(pulls)
     if english:
         summary = f"[**{total} merged PRs**]({SEARCH}) across **{len(groups)} external repositories**"
     else:
-        summary = f"为 **{len(groups)} 个外部开源项目** 贡献了 [**{total} 个已合并 PR**]({SEARCH})"
+        summary = f"**{len(groups)} 个外部开源项目** 合并了我的 [**{total} 个 PR**]({SEARCH})"
     # Recurring collaboration, counted from the same verified set as the total.
     name = "wuisabel-gif/MemWhale"
     if len(groups.get(name, [])) > 1:
         count = len(groups[name])
         url = f"https://github.com/{name}/pulls?q=is%3Apr+is%3Amerged+author%3AWhiteSailLabs"
         summary += (f", including [**{count} in MemWhale**]({url})" if english
-                    else f"，其中 [**{count} 个贡献给了 MemWhale**]({url})")
+                    else f"，其中 [**MemWhale 合并了 {count} 个**]({url})")
     summary += "." if english else "。"
 
     sections = [summary, table([row(k) for k in selected])]
