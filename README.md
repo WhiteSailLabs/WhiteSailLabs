@@ -16,28 +16,31 @@ I’m Levan Chen, an **AI Native Builder**.
 [**Cherry Studio**](https://github.com/CherryHQ/cherry-studio) · [**MemWhale**](https://github.com/wuisabel-gif/MemWhale)  [**agent‑trace**](https://github.com/Siddhant-K-code/agent-trace) · [**P‑Accept**](https://github.com/mikutyan4/P-Accept)
 
 <details>
-<summary>Contributions across 20 projects</summary>
+<summary>Contributions across 23 projects</summary>
 
 | Project | Stars | Activity |
 | --- | ---: | --- |
-| [**Cherry Studio**](https://github.com/CherryHQ/cherry-studio) | ★ 54,950 | [View ↗](https://github.com/CherryHQ/cherry-studio/pulls?q=is%3Apr+author%3AWhiteSailLabs) |
+| [**Cherry Studio**](https://github.com/CherryHQ/cherry-studio) | ★ 54,967 | [View ↗](https://github.com/CherryHQ/cherry-studio/pulls?q=is%3Apr+author%3AWhiteSailLabs) |
 | [**MemWhale**](https://github.com/wuisabel-gif/MemWhale) | ★ 239 | [View ↗](https://github.com/wuisabel-gif/MemWhale/pulls?q=is%3Apr+author%3AWhiteSailLabs) |
-| [**agent-trace**](https://github.com/Siddhant-K-code/agent-trace) | ★ 317 | [View ↗](https://github.com/Siddhant-K-code/agent-trace/pulls?q=is%3Apr+author%3AWhiteSailLabs) |
-| [**P-Accept**](https://github.com/mikutyan4/P-Accept) | ★ 1,984 | [View ↗](https://github.com/mikutyan4/P-Accept/pulls?q=is%3Apr+author%3AWhiteSailLabs) |
+| [**agent-trace**](https://github.com/Siddhant-K-code/agent-trace) | ★ 320 | [View ↗](https://github.com/Siddhant-K-code/agent-trace/pulls?q=is%3Apr+author%3AWhiteSailLabs) |
+| [**P-Accept**](https://github.com/mikutyan4/P-Accept) | ★ 2,013 | [View ↗](https://github.com/mikutyan4/P-Accept/pulls?q=is%3Apr+author%3AWhiteSailLabs) |
 | [**agy-hq**](https://github.com/zjshen14/agy-hq) | ★ 76 | [View ↗](https://github.com/zjshen14/agy-hq/pulls?q=is%3Apr+author%3AWhiteSailLabs) |
 | [**ansvisor**](https://github.com/ansvisor/ansvisor) | ★ 288 | [View ↗](https://github.com/ansvisor/ansvisor/pulls?q=is%3Apr+author%3AWhiteSailLabs) |
 | [**backlot**](https://github.com/brekkylab/backlot) | ★ 239 | [View ↗](https://github.com/brekkylab/backlot/pulls?q=is%3Apr+author%3AWhiteSailLabs) |
 | [**berth**](https://github.com/T-Crypt/berth) | ★ 323 | [View ↗](https://github.com/T-Crypt/berth/pulls?q=is%3Apr+author%3AWhiteSailLabs) |
+| [**cifuse**](https://github.com/brunnojob/cifuse) | ★ 502 | [View ↗](https://github.com/brunnojob/cifuse/pulls?q=is%3Apr+author%3AWhiteSailLabs) |
 | [**dataranger**](https://github.com/akshaysharma1088/dataranger) | ★ 74 | [View ↗](https://github.com/akshaysharma1088/dataranger/pulls?q=is%3Apr+author%3AWhiteSailLabs) |
-| [**dreamshift**](https://github.com/dreamshiftdev/dreamshift) | ★ 557 | [View ↗](https://github.com/dreamshiftdev/dreamshift/pulls?q=is%3Apr+author%3AWhiteSailLabs) |
-| [**dsh-agy-link**](https://github.com/amlyczz/dsh-agy-link) | ★ 371 | [View ↗](https://github.com/amlyczz/dsh-agy-link/pulls?q=is%3Apr+author%3AWhiteSailLabs) |
-| [**Fresher**](https://github.com/AlexSergey/fresher) | ★ 554 | [View ↗](https://github.com/AlexSergey/fresher/pulls?q=is%3Apr+author%3AWhiteSailLabs) |
+| [**devrescue**](https://github.com/brunnojob/devrescue) | ★ 382 | [View ↗](https://github.com/brunnojob/devrescue/pulls?q=is%3Apr+author%3AWhiteSailLabs) |
+| [**dreamshift**](https://github.com/dreamshiftdev/dreamshift) | ★ 567 | [View ↗](https://github.com/dreamshiftdev/dreamshift/pulls?q=is%3Apr+author%3AWhiteSailLabs) |
+| [**dsh-agy-link**](https://github.com/amlyczz/dsh-agy-link) | ★ 372 | [View ↗](https://github.com/amlyczz/dsh-agy-link/pulls?q=is%3Apr+author%3AWhiteSailLabs) |
+| [**Fresher**](https://github.com/AlexSergey/fresher) | ★ 562 | [View ↗](https://github.com/AlexSergey/fresher/pulls?q=is%3Apr+author%3AWhiteSailLabs) |
 | [**fundlix**](https://github.com/hpoenixf/fundlix) | ★ 60 | [View ↗](https://github.com/hpoenixf/fundlix/pulls?q=is%3Apr+author%3AWhiteSailLabs) |
 | [**HawDB**](https://github.com/nowledge-co/hawdb) | ★ 255 | [View ↗](https://github.com/nowledge-co/hawdb/pulls?q=is%3Apr+author%3AWhiteSailLabs) |
-| [**hi-harness**](https://github.com/hi-harness/hi-harness) | ★ 715 | [View ↗](https://github.com/hi-harness/hi-harness/pulls?q=is%3Apr+author%3AWhiteSailLabs) |
-| [**localdive**](https://github.com/EschatiaLabs/localdive) | ★ 718 | [View ↗](https://github.com/EschatiaLabs/localdive/pulls?q=is%3Apr+author%3AWhiteSailLabs) |
-| [**openbridge**](https://github.com/d-kavinraja/openbridge) | ★ 114 | [View ↗](https://github.com/d-kavinraja/openbridge/pulls?q=is%3Apr+author%3AWhiteSailLabs) |
+| [**hi-harness**](https://github.com/hi-harness/hi-harness) | ★ 721 | [View ↗](https://github.com/hi-harness/hi-harness/pulls?q=is%3Apr+author%3AWhiteSailLabs) |
+| [**localdive**](https://github.com/EschatiaLabs/localdive) | ★ 721 | [View ↗](https://github.com/EschatiaLabs/localdive/pulls?q=is%3Apr+author%3AWhiteSailLabs) |
+| [**openbridge**](https://github.com/d-kavinraja/openbridge) | ★ 116 | [View ↗](https://github.com/d-kavinraja/openbridge/pulls?q=is%3Apr+author%3AWhiteSailLabs) |
 | [**Revora**](https://github.com/d-kavinraja/revora) | ★ 142 | [View ↗](https://github.com/d-kavinraja/revora/pulls?q=is%3Apr+author%3AWhiteSailLabs) |
+| [**stackatlas**](https://github.com/brunnojob/stackatlas) | ★ 236 | [View ↗](https://github.com/brunnojob/stackatlas/pulls?q=is%3Apr+author%3AWhiteSailLabs) |
 | [**tokensave-core**](https://github.com/tokensave-dev/tokensave-core) | ★ 2 | [View ↗](https://github.com/tokensave-dev/tokensave-core/pulls?q=is%3Apr+author%3AWhiteSailLabs) |
 | [**Xenon**](https://github.com/xianyu-sheng/Xenon) | ★ 73 | [View ↗](https://github.com/xianyu-sheng/Xenon/pulls?q=is%3Apr+author%3AWhiteSailLabs) |
 
